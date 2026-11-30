@@ -1,0 +1,865 @@
+food_name,compound_name,smiles
+lowbush blueberry,Cyanidin 3-(6''-acetyl-galactoside),[H][C@]1(COC(C)=O)O[C@@]([H])(OC2=CC3=C(O)C=C(O)C=C3[O+]=C2C2=CC=C(O)C(O)=C2)[C@]([H])(O)[C@@]([H])(O)[C@@]1([H])O
+highbush blueberry,Cyanidin 3-(6''-acetyl-galactoside),[H][C@]1(COC(C)=O)O[C@@]([H])(OC2=CC3=C(O)C=C(O)C=C3[O+]=C2C2=CC=C(O)C(O)=C2)[C@]([H])(O)[C@@]([H])(O)[C@@]1([H])O
+strawberry,Cyanidin 3-(6''-succinyl-glucoside),[H][C@]1(COC(=O)CCC(O)=O)O[C@@]([H])(OC2=CC3=C(O)C=C(O)C=C3[O+]=C2C2=CC=C(O)C(O)=C2)[C@]([H])(O)[C@@]([H])(O)[C@]1([H])O
+grape wine,Pinotin A,[H][C@]1(CO)O[C@@]([H])(OC2=C3C=C(OC4=CC(O)=CC([O+]=C2C2=CC(OC)=C(O)C(OC)=C2)=C34)C2=CC=C(O)C(O)=C2)[C@]([H])(O)[C@@]([H])(O)[C@]1([H])O
+common grape,Pinotin A,[H][C@]1(CO)O[C@@]([H])(OC2=C3C=C(OC4=CC(O)=CC([O+]=C2C2=CC(OC)=C(O)C(OC)=C2)=C34)C2=CC=C(O)C(O)=C2)[C@]([H])(O)[C@@]([H])(O)[C@]1([H])O
+garden onion,"Quercetin 3,4',7-triglucoside",OCC1OC(OC2=CC3=C(C(O)=C2)C(=O)C(OC2OC(CO)C(O)C(O)C2O)=C(O3)C2=CC(O)=C(OC3OC(CO)C(O)C(O)C3O)C=C2)C(O)C(O)C1O
+beer,"3,7-Dimethylquercetin",COC1=CC2=C(C(O)=C1)C(=O)C(OC)=C(O2)C1=CC(O)=C(O)C=C1
+grape wine,"3,7-Dimethylquercetin",COC1=CC2=C(C(O)=C1)C(=O)C(OC)=C(O2)C1=CC(O)=C(O)C=C1
+endive,"Quercetin 3-O-(6""-malonyl-glucoside) 7-O-glucoside",OCC1OC(OC2=CC3=C(C(O)=C2)C(=O)C(OC2OC(COC(=O)CC(O)=O)C(O)C(O)C2O)=C(O3)C2=CC(O)=C(O)C=C2)C(O)C(O)C1O
+lettuce,"Quercetin 3-O-(6""-malonyl-glucoside) 7-O-glucoside",OCC1OC(OC2=CC3=C(C(O)=C2)C(=O)C(OC2OC(COC(=O)CC(O)=O)C(O)C(O)C2O)=C(O3)C2=CC(O)=C(O)C=C2)C(O)C(O)C1O
+cocoa powder,Caffeoyl aspartic acid,OC(=O)CC(NC(=O)\C=C\C1=CC(O)=C(O)C=C1)C(O)=O
+hot chocolate,Caffeoyl aspartic acid,OC(=O)CC(NC(=O)\C=C\C1=CC(O)=C(O)C=C1)C(O)=O
+many foods,"3,4-Dihydroxyphenylacetic acid",OC(=O)CC1=CC(O)=C(O)C=C1
+some of which are alaska blueberry,"3,4-Dihydroxyphenylacetic acid",OC(=O)CC1=CC(O)=C(O)C=C1
+cauliflower,"3,4-Dihydroxyphenylacetic acid",OC(=O)CC1=CC(O)=C(O)C=C1
+ucuhuba,"3,4-Dihydroxyphenylacetic acid",OC(=O)CC1=CC(O)=C(O)C=C1
+fox grape,"3,4-Dihydroxyphenylacetic acid",OC(=O)CC1=CC(O)=C(O)C=C1
+olive,Homoveratric acid,COC1=CC=C(CC(O)=O)C=C1OC
+olive,"3,4-DHPEA-EA",COC(=O)C1=CO[C@@H](O)\C(=C/C)[C@@H]1CC(=O)OCCC1=CC=C(O)C(O)=C1
+olive,p-HPEA-EDA,[H]\C(C)=C(/C=O)C(CC=O)CC(=O)OCCC1=CC=C(O)C=C1
+many foods,4-Ethylphenol,CCC1=CC=C(O)C=C1
+some of which are red raspberry,4-Ethylphenol,CCC1=CC=C(O)C=C1
+beer,4-Ethylphenol,CCC1=CC=C(O)C=C1
+arabica coffee,4-Ethylphenol,CCC1=CC=C(O)C=C1
+corn,4-Ethylphenol,CCC1=CC=C(O)C=C1
+common bean,Estradiol,[H][C@@]12CC[C@H](O)[C@@]1(C)CC[C@]1([H])C3=C(CC[C@@]21[H])C=C(O)C=C3
+pomegranate,Estradiol,[H][C@@]12CC[C@H](O)[C@@]1(C)CC[C@]1([H])C3=C(CC[C@@]21[H])C=C(O)C=C3
+onion-family vegetables,Ophiopogonin C',CC1C2C(CC3C4CC=C5CC(CCC5(C)C4CCC23C)OC2OC(CO)C(O)C(O)C2OC2OC(C)C(O)C(O)C2O)OC11CCC(C)CO1
+caraway,Erythritol,OCC(O)C(O)CO
+garden tomato,Erythritol,OCC(O)C(O)CO
+fats,Prenyl acetate,CC(C)=CCOC(C)=O
+oils,Prenyl acetate,CC(C)=CCOC(C)=O
+many foods,Phytic acid,OP(O)(=O)O[C@H]1[C@H](OP(O)(O)=O)[C@@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@@H]1OP(O)(O)=O
+some of which are carrot,Phytic acid,OP(O)(=O)O[C@H]1[C@H](OP(O)(O)=O)[C@@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@@H]1OP(O)(O)=O
+black walnut,Phytic acid,OP(O)(=O)O[C@H]1[C@H](OP(O)(O)=O)[C@@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@@H]1OP(O)(O)=O
+soy bean,Phytic acid,OP(O)(=O)O[C@H]1[C@H](OP(O)(O)=O)[C@@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@@H]1OP(O)(O)=O
+almond,Phytic acid,OP(O)(=O)O[C@H]1[C@H](OP(O)(O)=O)[C@@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@@H]1OP(O)(O)=O
+green vegetables,Asparagoside B,CC(CCC1(O)OC2CC3C4CCC5CC(O)CCC5(C)C4CCC3(C)C2C1C)COC1OC(CO)C(O)C(O)C1O
+cereals,"(3beta,5alpha)-Ergosta-7,23-dien-3-ol",CC(C)C(\C)=C\CC(C)C1CCC2C3=CCC4CC(O)CCC4(C)C3CCC12C
+cereal products,"(3beta,5alpha)-Ergosta-7,23-dien-3-ol",CC(C)C(\C)=C\CC(C)C1CCC2C3=CCC4CC(O)CCC4(C)C3CCC12C
+fats,"(3beta,5alpha)-Ergosta-7,23-dien-3-ol",CC(C)C(\C)=C\CC(C)C1CCC2C3=CCC4CC(O)CCC4(C)C3CCC12C
+oils,"(3beta,5alpha)-Ergosta-7,23-dien-3-ol",CC(C)C(\C)=C\CC(C)C1CCC2C3=CCC4CC(O)CCC4(C)C3CCC12C
+many foods,L-Malic acid caffeate,OC(=O)CC(OC(=O)\C=C\C1=CC=C(O)C(O)=C1)C(O)=O
+some of which are yellow wax bean,L-Malic acid caffeate,OC(=O)CC(OC(=O)\C=C\C1=CC=C(O)C(O)=C1)C(O)=O
+herbs,L-Malic acid caffeate,OC(=O)CC(OC(=O)\C=C\C1=CC=C(O)C(O)=C1)C(O)=O
+spices,L-Malic acid caffeate,OC(=O)CC(OC(=O)\C=C\C1=CC=C(O)C(O)=C1)C(O)=O
+tea,L-Malic acid caffeate,OC(=O)CC(OC(=O)\C=C\C1=CC=C(O)C(O)=C1)C(O)=O
+pulses,L-Malic acid caffeate,OC(=O)CC(OC(=O)\C=C\C1=CC=C(O)C(O)=C1)C(O)=O
+winged bean,1-Methoxyphaseollidin,COC1=C2C3OC4=C(C=CC(O)=C4CC=C(C)C)C3COC2=CC(O)=C1
+pulses,1-Methoxyphaseollidin,COC1=C2C3OC4=C(C=CC(O)=C4CC=C(C)C)C3COC2=CC(O)=C1
+fruits,"(3beta,5alpha,6alpha)-Cholest-8-ene-3,6-diol",CC(C)CCCC(C)C1CCC2C3=C(CCC12C)C1(C)CCC(O)CC1C(O)C3
+fruits,Mucronine D,CCC(C)C1NC(=O)C2C(CCN2C(=O)C(CC(C)C)NC(=O)C(CC2=CC=CC=C2)N(C)C)OC2=CC=C(OC)C(=C2)\C=C/NC1=O
+fruits,Nummularine A,CCC(C)C1NC(=O)C2C(CCN2C(=O)C(CC(C)C)NC(=O)C(CC2=CC=CC=C2)NC)OC2=CC=C(OC)C(=C2)\C=C/NC1=O
+cherimoya,Oxoglaucine,COC1=CC2=C(C=C1OC)C1=C(OC)C(OC)=CC3=C1C(=NC=C3)C2=O
+beverages,Oxoglaucine,COC1=CC2=C(C=C1OC)C1=C(OC)C(OC)=CC3=C1C(=NC=C3)C2=O
+fruits,Oxoglaucine,COC1=CC2=C(C=C1OC)C1=C(OC)C(OC)=CC3=C1C(=NC=C3)C2=O
+garden tomato,beta1-Tomatidine,CC1C2C(CC3C4CCC5CC(CCC5(C)C4CCC23C)OC2OC(CO)C(OC3OC(CO)C(O)C(O)C3OC3OC(CO)C(O)C(O)C3O)C(O)C2O)OC11CCC(C)CN1
+cereals,Blepharin,OCC1OC(OC2OC3=CC=CC=C3NC2=O)C(O)C(O)C1O
+cereal products,Blepharin,OCC1OC(OC2OC3=CC=CC=C3NC2=O)C(O)C(O)C1O
+fats,Blepharin,OCC1OC(OC2OC3=CC=CC=C3NC2=O)C(O)C(O)C1O
+oils,Blepharin,OCC1OC(OC2OC3=CC=CC=C3NC2=O)C(O)C(O)C1O
+corn,Blepharin,OCC1OC(OC2OC3=CC=CC=C3NC2=O)C(O)C(O)C1O
+herbs,Murrayenol,CC1(C)OC1C1CC(C(O)O1)C1CCC2(C)C3=CCC4C(C)(C)C(O)C=CC4(C)C3CCC12C
+spices,Murrayenol,CC1(C)OC1C1CC(C(O)O1)C1CCC2(C)C3=CCC4C(C)(C)C(O)C=CC4(C)C3CCC12C
+many foods,Geranyl apiosyl-glucoside,CC(C)=CCC\C(C)=C/COC1OC(COC2OCC(O)(CO)C2O)C(O)C(O)C1O
+some of which are green vegetables,Geranyl apiosyl-glucoside,CC(C)=CCC\C(C)=C/COC1OC(COC2OCC(O)(CO)C2O)C(O)C(O)C1O
+alcoholic beverages,Geranyl apiosyl-glucoside,CC(C)=CCC\C(C)=C/COC1OC(COC2OCC(O)(CO)C2O)C(O)C(O)C1O
+herbs,Geranyl apiosyl-glucoside,CC(C)=CCC\C(C)=C/COC1OC(COC2OCC(O)(CO)C2O)C(O)C(O)C1O
+spices,Geranyl apiosyl-glucoside,CC(C)=CCC\C(C)=C/COC1OC(COC2OCC(O)(CO)C2O)C(O)C(O)C1O
+fruits,Geranyl apiosyl-glucoside,CC(C)=CCC\C(C)=C/COC1OC(COC2OCC(O)(CO)C2O)C(O)C(O)C1O
+many foods,Neryl glucoside,CC(C)=CCC\C(C)=C/COC1OC(CO)C(O)C(O)C1O
+some of which are common grape,Neryl glucoside,CC(C)=CCC\C(C)=C/COC1OC(CO)C(O)C(O)C1O
+fruits,Neryl glucoside,CC(C)=CCC\C(C)=C/COC1OC(CO)C(O)C(O)C1O
+tea,Neryl glucoside,CC(C)=CCC\C(C)=C/COC1OC(CO)C(O)C(O)C1O
+fats,Neryl glucoside,CC(C)=CCC\C(C)=C/COC1OC(CO)C(O)C(O)C1O
+oils,Neryl glucoside,CC(C)=CCC\C(C)=C/COC1OC(CO)C(O)C(O)C1O
+alcoholic beverages,Neryl arabinofuranosyl-glucoside,CC(C)=CCC\C(C)=C/COC1OC(COC2OC(CO)C(O)C2O)C(O)C(O)C1O
+fruits,Neryl arabinofuranosyl-glucoside,CC(C)=CCC\C(C)=C/COC1OC(COC2OC(CO)C(O)C2O)C(O)C(O)C1O
+common grape,Neryl arabinofuranosyl-glucoside,CC(C)=CCC\C(C)=C/COC1OC(COC2OC(CO)C(O)C2O)C(O)C(O)C1O
+cereals,Galactosyl 4-hydroxyproline,OCC1OC(OC(=O)C2CC(O)CN2)C(O)C(O)C1O
+cereal products,Galactosyl 4-hydroxyproline,OCC1OC(OC(=O)C2CC(O)CN2)C(O)C(O)C1O
+cereals,4-Hydroxyproline galactoside,OCC1OC(OC2CNC(C2)C(O)=O)C(O)C(O)C1O
+cereal products,4-Hydroxyproline galactoside,OCC1OC(OC2CNC(C2)C(O)=O)C(O)C(O)C1O
+pulses,N-Phenylacetylaspartic acid,OC(=O)CC(NC(=O)CC1=CC=CC=C1)C(O)=O
+common pea,N-Phenylacetylaspartic acid,OC(=O)CC(NC(=O)CC1=CC=CC=C1)C(O)=O
+root vegetables,Betavulgaroside I,CC1(C)CCC2(CCC3(C)C(=CCC4C5(C)CCC(OC6OC(C7OC(O)(C(OCC(O)=O)OC7C6O)C(O)=O)C(O)=O)C(C)(C)C5CCC34C)C2C1)C(=O)OC1OC(CO)C(O)C(O)C1O
+malabar spinach,Betavulgaroside I,CC1(C)CCC2(CCC3(C)C(=CCC4C5(C)CCC(OC6OC(C7OC(O)(C(OCC(O)=O)OC7C6O)C(O)=O)C(O)=O)C(C)(C)C5CCC34C)C2C1)C(=O)OC1OC(CO)C(O)C(O)C1O
+fruits,5Z-Octenyl acetate,CC\C=C/CCCCOC(C)=O
+pomes,"(R)-1-O-b-D-glucopyranosyl-1,3-octanediol",CCCCCC(O)CCOC1OC(CO)C(O)C(O)C1O
+many foods,Moupinamide,COC1=CC(\C=C\C(=O)NCCC2=CC=C(O)C=C2)=CC=C1O
+some of which are nutmeg,Moupinamide,COC1=CC(\C=C\C(=O)NCCC2=CC=C(O)C=C2)=CC=C1O
+amaranth,Moupinamide,COC1=CC(\C=C\C(=O)NCCC2=CC=C(O)C=C2)=CC=C1O
+sapodilla,Moupinamide,COC1=CC(\C=C\C(=O)NCCC2=CC=C(O)C=C2)=CC=C1O
+orange bell pepper,Moupinamide,COC1=CC(\C=C\C(=O)NCCC2=CC=C(O)C=C2)=CC=C1O
+many foods,N-Methyltyramine,CNCCC1=CC=C(O)C=C1
+some of which are cereals,N-Methyltyramine,CNCCC1=CC=C(O)C=C1
+cereal products,N-Methyltyramine,CNCCC1=CC=C(O)C=C1
+lemon,N-Methyltyramine,CNCCC1=CC=C(O)C=C1
+barley,N-Methyltyramine,CNCCC1=CC=C(O)C=C1
+sweet orange,N-Methyltyramine,CNCCC1=CC=C(O)C=C1
+tea,O-Methylcorypalline,COC1=CC2=C(CN(C)CC2)C=C1OC
+coffee,O-Methylcorypalline,COC1=CC2=C(CN(C)CC2)C=C1OC
+coffee products,O-Methylcorypalline,COC1=CC2=C(CN(C)CC2)C=C1OC
+sacred lotus,O-Methylcorypalline,COC1=CC2=C(CN(C)CC2)C=C1OC
+root vegetables,gamma2-Solamarine,CC1C2C(CC3C4CC=C5CC(CCC5(C)C4CCC23C)OC2OC(CO)C(OC3OC(C)C(O)C(O)C3O)C(O)C2O)OC11CCC(C)CN1
+many foods,2'-Hydroxydaidzein,OC1=CC(O)=C(C=C1)C1=COC2=C(C=CC(O)=C2)C1=O
+some of which are butternut squash,2'-Hydroxydaidzein,OC1=CC(O)=C(C=C1)C1=COC2=C(C=CC(O)=C2)C1=O
+ginger,2'-Hydroxydaidzein,OC1=CC(O)=C(C=C1)C1=COC2=C(C=CC(O)=C2)C1=O
+summer grape,2'-Hydroxydaidzein,OC1=CC(O)=C(C=C1)C1=COC2=C(C=CC(O)=C2)C1=O
+yam,2'-Hydroxydaidzein,OC1=CC(O)=C(C=C1)C1=COC2=C(C=CC(O)=C2)C1=O
+alcoholic beverages,Solacauline,CC1C2CCC(C)CN2C2CC3C4CC=C5CC(CCC5(C)C4CCC3(C)C12)OC1OCC(OC2OCC(OC3OC(CO)C(O)C(O)C3O)C(O)C2O)C(O)C1O
+potato,Solacauline,CC1C2CCC(C)CN2C2CC3C4CC=C5CC(CCC5(C)C4CCC3(C)C12)OC1OCC(OC2OCC(OC3OC(CO)C(O)C(O)C3O)C(O)C2O)C(O)C1O
+herbs,"(E,E)-Trichostachine",O=C(\C=C\C=C\C1=CC=C2OCOC2=C1)N1CCCC1
+spices,"(E,E)-Trichostachine",O=C(\C=C\C=C\C1=CC=C2OCOC2=C1)N1CCCC1
+pepper (spice),"(E,E)-Trichostachine",O=C(\C=C\C=C\C1=CC=C2OCOC2=C1)N1CCCC1
+many foods,L-Tyrosine,NC(CC1=CC=C(O)C=C1)C(O)=O
+some of which are blue crab,L-Tyrosine,NC(CC1=CC=C(O)C=C1)C(O)=O
+sweet rowanberry,L-Tyrosine,NC(CC1=CC=C(O)C=C1)C(O)=O
+lemon sole,L-Tyrosine,NC(CC1=CC=C(O)C=C1)C(O)=O
+alpine sweetvetch,L-Tyrosine,NC(CC1=CC=C(O)C=C1)C(O)=O
+the opium poppy,Papaverine,COC1=C(OC)C=C(CC2=NC=CC3=CC(OC)=C(OC)C=C23)C=C1
+papaverine differs in both structure,Papaverine,COC1=C(OC)C=C(CC2=NC=CC3=CC(OC)=C(OC)C=C23)C=C1
+pharmacological action from the analgesic (morphine-related) opium alkaloids (opiates),Papaverine,COC1=C(OC)C=C(CC2=NC=CC3=CC(OC)=C(OC)C=C23)C=C1
+herbs,Isopiperine,O=C(\C=C\C=C\C1=CC2=C(OCO2)C=C1)N1CCCCC1
+spices,Isopiperine,O=C(\C=C\C=C\C1=CC2=C(OCO2)C=C1)N1CCCCC1
+pepper (spice),Isopiperine,O=C(\C=C\C=C\C1=CC2=C(OCO2)C=C1)N1CCCCC1
+many foods,Chlorogenoquinone,OC1CC(O)(CC(OC(=O)\C=C/C2=CC(=O)C(=O)C=C2)C1O)C(O)=O
+some of which are wild carrot,Chlorogenoquinone,OC1CC(O)(CC(OC(=O)\C=C/C2=CC(=O)C(=O)C=C2)C1O)C(O)=O
+carrot,Chlorogenoquinone,OC1CC(O)(CC(OC(=O)\C=C/C2=CC(=O)C(=O)C=C2)C1O)C(O)=O
+blackcurrant,Chlorogenoquinone,OC1CC(O)(CC(OC(=O)\C=C/C2=CC(=O)C(=O)C=C2)C1O)C(O)=O
+pear,Chlorogenoquinone,OC1CC(O)(CC(OC(=O)\C=C/C2=CC(=O)C(=O)C=C2)C1O)C(O)=O
+many foods,L-Stachydrine,C[N+]1(C)CCC[C@H]1C([O-])=O
+some of which are capers,L-Stachydrine,C[N+]1(C)CCC[C@H]1C([O-])=O
+pulses,L-Stachydrine,C[N+]1(C)CCC[C@H]1C([O-])=O
+lemon,L-Stachydrine,C[N+]1(C)CCC[C@H]1C([O-])=O
+alfalfa,L-Stachydrine,C[N+]1(C)CCC[C@H]1C([O-])=O
+pulses,L-3-Aminodihydro-2(3H)-furanone,NC1CCOC1=O
+common pea,L-3-Aminodihydro-2(3H)-furanone,NC1CCOC1=O
+many foods,L-Lysine,NCCCC[C@H](N)C(O)=O
+some of which are rocket salad (sspecies),L-Lysine,NCCCC[C@H](N)C(O)=O
+lingonberry,L-Lysine,NCCCC[C@H](N)C(O)=O
+japanese persimmon,L-Lysine,NCCCC[C@H](N)C(O)=O
+welsh onion,L-Lysine,NCCCC[C@H](N)C(O)=O
+garden onion,gamma-L-Glutamyl-S-(2-carboxy-1-propyl)cysteinylglycine,CC(CSCC(NC(=O)CCC(N)C(O)=O)C(=O)NCC(O)=O)C(O)=O
+garlic,gamma-L-Glutamyl-S-(2-carboxy-1-propyl)cysteinylglycine,CC(CSCC(NC(=O)CCC(N)C(O)=O)C(=O)NCC(O)=O)C(O)=O
+onion-family vegetables,gamma-L-Glutamyl-S-(2-carboxy-1-propyl)cysteinylglycine,CC(CSCC(NC(=O)CCC(N)C(O)=O)C(=O)NCC(O)=O)C(O)=O
+many foods,N-gamma-L-Glutamyl-L-isoleucine,CCC(C)C(NC(=O)CCC(N)C(O)=O)C(O)=O
+some of which are garden onion,N-gamma-L-Glutamyl-L-isoleucine,CCC(C)C(NC(=O)CCC(N)C(O)=O)C(O)=O
+soft-necked garlic,N-gamma-L-Glutamyl-L-isoleucine,CCC(C)C(NC(=O)CCC(N)C(O)=O)C(O)=O
+pulses,N-gamma-L-Glutamyl-L-isoleucine,CCC(C)C(NC(=O)CCC(N)C(O)=O)C(O)=O
+onion-family vegetables,N-gamma-L-Glutamyl-L-isoleucine,CCC(C)C(NC(=O)CCC(N)C(O)=O)C(O)=O
+garden onion,N-gamma-L-Glutamyl-L-valine,CC(C)C(NC(=O)CCC(N)C(O)=O)C(O)=O
+soft-necked garlic,N-gamma-L-Glutamyl-L-valine,CC(C)C(NC(=O)CCC(N)C(O)=O)C(O)=O
+onion-family vegetables,N-gamma-L-Glutamyl-L-valine,CC(C)C(NC(=O)CCC(N)C(O)=O)C(O)=O
+tea,L-2-Amino-3-(oxalylamino)propanoic acid,NC(CNC(=O)C(O)=O)C(O)=O
+grass pea,L-2-Amino-3-(oxalylamino)propanoic acid,NC(CNC(=O)C(O)=O)C(O)=O
+pulses,"(S)-a-Amino-2,5-dihydro-5-oxo-4-isoxazolepropanoic acid N2-glucoside",NC(CC1=CN(OC1=O)C1OC(CO)C(O)C(O)C1O)C(O)=O
+common pea,"(S)-a-Amino-2,5-dihydro-5-oxo-4-isoxazolepropanoic acid N2-glucoside",NC(CC1=CN(OC1=O)C1OC(CO)C(O)C(O)C1O)C(O)=O
+red beetroot,Neobetanin,OCC1OC(OC2=C(O)C=C3C(CC(C([O-])=O)\[N+]3=C/C=C3C=C(NC(=C3)C(O)=O)C(O)=O)=C2)C(O)C(O)C1O
+fruits,Neobetanin,OCC1OC(OC2=C(O)C=C3C(CC(C([O-])=O)\[N+]3=C/C=C3C=C(NC(=C3)C(O)=O)C(O)=O)=C2)C(O)C(O)C1O
+root vegetables,Neobetanin,OCC1OC(OC2=C(O)C=C3C(CC(C([O-])=O)\[N+]3=C/C=C3C=C(NC(=C3)C(O)=O)C(O)=O)=C2)C(O)C(O)C1O
+cereals,Amaranthin,OCC1OC(OC2=C(O)C=C3C(CC(C([O-])=O)\[N+]3=C/C=C3\CC(NC(=C3)C(O)=O)C(O)=O)=C2)C(OC2OC(C(O)C(O)C2O)C(O)=O)C(O)C1O
+cereal products,Amaranthin,OCC1OC(OC2=C(O)C=C3C(CC(C([O-])=O)\[N+]3=C/C=C3\CC(NC(=C3)C(O)=O)C(O)=O)=C2)C(OC2OC(C(O)C(O)C2O)C(O)=O)C(O)C1O
+green vegetables,Amaranthin,OCC1OC(OC2=C(O)C=C3C(CC(C([O-])=O)\[N+]3=C/C=C3\CC(NC(=C3)C(O)=O)C(O)=O)=C2)C(OC2OC(C(O)C(O)C2O)C(O)=O)C(O)C1O
+spinach,Amaranthin,OCC1OC(OC2=C(O)C=C3C(CC(C([O-])=O)\[N+]3=C/C=C3\CC(NC(=C3)C(O)=O)C(O)=O)=C2)C(OC2OC(C(O)C(O)C2O)C(O)=O)C(O)C1O
+red beetroot,Prebetanin,OC1C(O)C(COS(O)(=O)=O)OC(OC2=C(O)C=C3C(CC(C([O-])=O)\[N+]3=C/C=C3\CC(NC(=C3)C(O)=O)C(O)=O)=C2)C1O
+common beet,Prebetanin,OC1C(O)C(COS(O)(=O)=O)OC(OC2=C(O)C=C3C(CC(C([O-])=O)\[N+]3=C/C=C3\CC(NC(=C3)C(O)=O)C(O)=O)=C2)C1O
+root vegetables,Prebetanin,OC1C(O)C(COS(O)(=O)=O)OC(OC2=C(O)C=C3C(CC(C([O-])=O)\[N+]3=C/C=C3\CC(NC(=C3)C(O)=O)C(O)=O)=C2)C1O
+root vegetables,Isobetanidin,OC(=O)C1C\C(=C/C=[N+]2\C(CC3=CC(O)=C(O)C=C23)C([O-])=O)C=C(N1)C(O)=O
+pulses,L-2-Amino-4-(aminooxy)butanoic acid,NOCCC(N)C(O)=O
+many foods,L-Canavanine,NC(CCON=C(N)N)C(O)=O
+some of which are mamey sapote,L-Canavanine,NC(CCON=C(N)N)C(O)=O
+purslane,L-Canavanine,NC(CCON=C(N)N)C(O)=O
+hard wheat,L-Canavanine,NC(CCON=C(N)N)C(O)=O
+cabbage,L-Canavanine,NC(CCON=C(N)N)C(O)=O
+many foods,"NG,NG-Dimethyl-L-arginine",N[C@@H](CCC\N=C(/N)N(C)C)C(O)=O
+some of which are yellow wax bean,"NG,NG-Dimethyl-L-arginine",N[C@@H](CCC\N=C(/N)N(C)C)C(O)=O
+spinach,"NG,NG-Dimethyl-L-arginine",N[C@@H](CCC\N=C(/N)N(C)C)C(O)=O
+green zucchini,"NG,NG-Dimethyl-L-arginine",N[C@@H](CCC\N=C(/N)N(C)C)C(O)=O
+white cabbage,"NG,NG-Dimethyl-L-arginine",N[C@@H](CCC\N=C(/N)N(C)C)C(O)=O
+pulses,"NG,N'G-Dimethyl-L-arginine",CN\C(NCCC[C@H](N)C(O)=O)=N/C
+many foods,Cycloalliin,CC1CS(=O)CC(N1)C(O)=O
+some of which are wild leek,Cycloalliin,CC1CS(=O)CC(N1)C(O)=O
+garden onion,Cycloalliin,CC1CS(=O)CC(N1)C(O)=O
+onion-family vegetables,Cycloalliin,CC1CS(=O)CC(N1)C(O)=O
+soft-necked garlic,Cycloalliin,CC1CS(=O)CC(N1)C(O)=O
+many foods,Syringic acid,COC1=CC(=CC(OC)=C1O)C(O)=O
+some of which are common pea,Syringic acid,COC1=CC(=CC(OC)=C1O)C(O)=O
+mung bean,Syringic acid,COC1=CC(=CC(OC)=C1O)C(O)=O
+rosemary,Syringic acid,COC1=CC(=CC(OC)=C1O)C(O)=O
+dill,Syringic acid,COC1=CC(=CC(OC)=C1O)C(O)=O
+animal foods,Desmosine,NC(CCCC[N+]1=CC(CCC(N)C(O)=O)=C(CCCC(N)C(O)=O)C(CCC(N)C(O)=O)=C1)C(O)=O
+mushrooms,L-Histidine trimethylbetaine,C[N+](C)(C)C(CC1=CN=CN1)C([O-])=O
+many foods,L-Homoserine,NC(CCO)C(O)=O
+some of which are cornmint,L-Homoserine,NC(CCO)C(O)=O
+star fruit,L-Homoserine,NC(CCO)C(O)=O
+common wheat,L-Homoserine,NC(CCO)C(O)=O
+nance,L-Homoserine,NC(CCO)C(O)=O
+root vegetables,L-4-Hydroxyglutamine,NC(CC(O)C(O)=N)C(O)=O
+many foods,L-Hypoglycin A,NC(CC1CC1=C)C(O)=O
+some of which are fox grape,L-Hypoglycin A,NC(CC1CC1=C)C(O)=O
+biscuit,L-Hypoglycin A,NC(CC1CC1=C)C(O)=O
+mamey sapote,L-Hypoglycin A,NC(CC1CC1=C)C(O)=O
+chinese chives,L-Hypoglycin A,NC(CC1CC1=C)C(O)=O
+many foods,Hypoglycin B,NC(CCC(=O)NC(CC1CC1=C)C(O)=O)C(O)=O
+some of which are jew's ear,Hypoglycin B,NC(CCC(=O)NC(CC1CC1=C)C(O)=O)C(O)=O
+black elderberry,Hypoglycin B,NC(CCC(=O)NC(CC1CC1=C)C(O)=O)C(O)=O
+rye,Hypoglycin B,NC(CCC(=O)NC(CC1CC1=C)C(O)=O)C(O)=O
+root vegetables,Hypoglycin B,NC(CCC(=O)NC(CC1CC1=C)C(O)=O)C(O)=O
+fruits,(¬±)-4-Methylene-2-pyrrolidinecarboxylic acid,OC(=O)C1CC(=C)CN1
+many foods,L-Pipecolic acid,OC(=O)[C@@H]1CCCCN1
+some of which are macadamia nut (m,L-Pipecolic acid,OC(=O)[C@@H]1CCCCN1
+many foods,Isoalliin,C\C=C/S(=O)CC(N)C(O)=O
+some of which are mamey sapote,Isoalliin,C\C=C/S(=O)CC(N)C(O)=O
+eggplant,Isoalliin,C\C=C/S(=O)CC(N)C(O)=O
+common cabbage,Isoalliin,C\C=C/S(=O)CC(N)C(O)=O
+abiyuch,Isoalliin,C\C=C/S(=O)CC(N)C(O)=O
+garden onion,(R)C(S)S-S-Propylcysteine sulfoxide,CCCS(=O)CC(N)C(O)=O
+onion-family vegetables,(R)C(S)S-S-Propylcysteine sulfoxide,CCCS(=O)CC(N)C(O)=O
+many foods,L-Alanine,C[C@H](N)C(O)=O
+some of which are snow crab,L-Alanine,C[C@H](N)C(O)=O
+persian lime,L-Alanine,C[C@H](N)C(O)=O
+papaya,L-Alanine,C[C@H](N)C(O)=O
+jerusalem artichoke,L-Alanine,C[C@H](N)C(O)=O
+many foods,alpha-Tocopherol,CC(C)CCC[C@@H](C)CCC[C@@H](C)CCC[C@]1(C)CCC2=C(O1)C(C)=C(C)C(O)=C2C
+some of which are custard apple,alpha-Tocopherol,CC(C)CCC[C@@H](C)CCC[C@@H](C)CCC[C@]1(C)CCC2=C(O1)C(C)=C(C)C(O)=C2C
+nopal,alpha-Tocopherol,CC(C)CCC[C@@H](C)CCC[C@@H](C)CCC[C@]1(C)CCC2=C(O1)C(C)=C(C)C(O)=C2C
+bitter gourd,alpha-Tocopherol,CC(C)CCC[C@@H](C)CCC[C@@H](C)CCC[C@]1(C)CCC2=C(O1)C(C)=C(C)C(O)=C2C
+kumquat,alpha-Tocopherol,CC(C)CCC[C@@H](C)CCC[C@@H](C)CCC[C@]1(C)CCC2=C(O1)C(C)=C(C)C(O)=C2C
+pulses,L-DOPA 3'-glucoside,NC(CC1=CC(OC2OC(CO)C(O)C(O)C2O)=C(O)C=C1)C(O)=O
+common pea,L-DOPA 3'-glucoside,NC(CC1=CC(OC2OC(CO)C(O)C(O)C2O)=C(O)C=C1)C(O)=O
+many foods,L-Proline,OC(=O)[C@@H]1CCCN1
+some of which are unclassified food or beverage,L-Proline,OC(=O)[C@@H]1CCCN1
+butterfat,L-Proline,OC(=O)[C@@H]1CCCN1
+yardlong bean,L-Proline,OC(=O)[C@@H]1CCCN1
+mixed nuts,L-Proline,OC(=O)[C@@H]1CCCN1
+pulses,L-carnitine,C[N+](C)(C)CC(O)CC([O-])=O
+common pea,L-carnitine,C[N+](C)(C)CC(O)CC([O-])=O
+many foods,Xanthotoxol,[H]OC1=C2OC(=O)C([H])=C([H])C2=C([H])C2=C1OC([H])=C2[H]
+some of which are fats,Xanthotoxol,[H]OC1=C2OC(=O)C([H])=C([H])C2=C([H])C2=C1OC([H])=C2[H]
+oils,Xanthotoxol,[H]OC1=C2OC(=O)C([H])=C([H])C2=C([H])C2=C1OC([H])=C2[H]
+green vegetables,Xanthotoxol,[H]OC1=C2OC(=O)C([H])=C([H])C2=C([H])C2=C1OC([H])=C2[H]
+herbs,Xanthotoxol,[H]OC1=C2OC(=O)C([H])=C([H])C2=C([H])C2=C1OC([H])=C2[H]
+spices,Xanthotoxol,[H]OC1=C2OC(=O)C([H])=C([H])C2=C([H])C2=C1OC([H])=C2[H]
+fig,Xanthotoxol,[H]OC1=C2OC(=O)C([H])=C([H])C2=C([H])C2=C1OC([H])=C2[H]
+cereals,Oryzarol,CCCCCCCCCCCCCCCC(=O)OC1=CC=C(CC=C)C=C1OC
+cereal products,Oryzarol,CCCCCCCCCCCCCCCC(=O)OC1=CC=C(CC=C)C=C1OC
+rice,Oryzarol,CCCCCCCCCCCCCCCC(=O)OC1=CC=C(CC=C)C=C1OC
+jicama,Erosnin,O=C1OC2=CC3=C(C=CO3)C=C2C2=C1C1=CC3=C(OCO3)C=C1O2
+pulses,Erosnin,O=C1OC2=CC3=C(C=CO3)C=C2C2=C1C1=CC3=C(OCO3)C=C1O2
+herbs,Eugenitin,COC1=CC2=C(C(=O)C=C(C)O2)C(O)=C1C
+spices,Eugenitin,COC1=CC2=C(C(=O)C=C(C)O2)C(O)=C1C
+cloves,Eugenitin,COC1=CC2=C(C(=O)C=C(C)O2)C(O)=C1C
+fruits,Dolichin A,CC(=C)C(O)CC1=C(O)C=CC2=C1OC1C2COC2=C1C=CC(O)=C2
+cowpea,Dolichin A,CC(=C)C(O)CC1=C(O)C=CC2=C1OC1C2COC2=C1C=CC(O)=C2
+herbs,Eupatilin,COC1=CC=C(C=C1OC)C1=CC(=O)C2=C(O1)C=C(O)C(OC)=C2O
+spices,Eupatilin,COC1=CC=C(C=C1OC)C1=CC(=O)C2=C(O1)C=C(O)C(OC)=C2O
+dill,Isodillapiole,COC1=C(OC)C(\C=C\C)=CC2=C1OCO2
+green vegetables,Isodillapiole,COC1=C(OC)C(\C=C\C)=CC2=C1OCO2
+herbs,Isoeugenitin,COC1=C(C)C2=C(C(O)=C1)C(=O)C=C(C)O2
+spices,Isoeugenitin,COC1=C(C)C2=C(C(O)=C1)C(=O)C=C(C)O2
+cloves,Isoeugenitin,COC1=C(C)C2=C(C(O)=C1)C(=O)C=C(C)O2
+fruits,Isomangiferin,OCC1OC(C(O)C(O)C1O)C1=C(O)C=C(O)C2=C1OC1=C(C=C(O)C(O)=C1)C2=O
+many foods,Isoorientin 2''-glucoside,OCC1OC(OC2C(O)C(O)C(CO)OC2C2=C(O)C3=C(OC(=CC3=O)C3=CC=C(O)C(O)=C3)C=C2O)C(O)C(O)C1O
+some of which are rice,Isoorientin 2''-glucoside,OCC1OC(OC2C(O)C(O)C(CO)OC2C2=C(O)C3=C(OC(=CC3=O)C3=CC=C(O)C(O)=C3)C=C2O)C(O)C(O)C1O
+cereals,Isoorientin 2''-glucoside,OCC1OC(OC2C(O)C(O)C(CO)OC2C2=C(O)C3=C(OC(=CC3=O)C3=CC=C(O)C(O)=C3)C=C2O)C(O)C(O)C1O
+cereal products,Isoorientin 2''-glucoside,OCC1OC(OC2C(O)C(O)C(CO)OC2C2=C(O)C3=C(OC(=CC3=O)C3=CC=C(O)C(O)=C3)C=C2O)C(O)C(O)C1O
+muskmelon,Isoorientin 2''-glucoside,OCC1OC(OC2C(O)C(O)C(CO)OC2C2=C(O)C3=C(OC(=CC3=O)C3=CC=C(O)C(O)=C3)C=C2O)C(O)C(O)C1O
+fruits,Isoorientin 2''-glucoside,OCC1OC(OC2C(O)C(O)C(CO)OC2C2=C(O)C3=C(OC(=CC3=O)C3=CC=C(O)C(O)=C3)C=C2O)C(O)C(O)C1O
+many foods,Isorhamnetin,COC1=C(O)C=CC(=C1)C1=C(O)C(=O)C2=C(O)C=C(O)C=C2O1
+some of which are italian sweet red pepper,Isorhamnetin,COC1=C(O)C=CC(=C1)C1=C(O)C(=O)C2=C(O)C=C(O)C=C2O1
+carrot,Isorhamnetin,COC1=C(O)C=CC(=C1)C1=C(O)C(=O)C2=C(O)C=C(O)C=C2O1
+yellow wax bean,Isorhamnetin,COC1=C(O)C=CC(=C1)C1=C(O)C(=O)C2=C(O)C=C(O)C=C2O1
+lemon balm,Isorhamnetin,COC1=C(O)C=CC(=C1)C1=C(O)C(=O)C2=C(O)C=C(O)C=C2O1
+sea-buckthornberry,Isorhamnetin 7-glucoside,COC1=CC(=CC=C1O)C1=C(O)C(=O)C2=C(O)C=C(OC3OC(CO)C(O)C(O)C3O)C=C2O1
+german camomile,Isorhamnetin 7-glucoside,COC1=CC(=CC=C1O)C1=C(O)C(=O)C2=C(O)C=C(OC3OC(CO)C(O)C(O)C3O)C=C2O1
+brassicas,Isorhamnetin 7-glucoside,COC1=CC(=CC=C1O)C1=C(O)C(=O)C2=C(O)C=C(OC3OC(CO)C(O)C(O)C3O)C=C2O1
+swede,Isorhamnetin 3-sophoroside 7-glucoside,COC1=CC(=CC=C1O)C1=C(OC2OC(CO)C(O)C(O)C2OC2OC(CO)C(O)C(O)C2O)C(=O)C2=C(O)C=C(OC3OC(CO)C(O)C(O)C3O)C=C2O1
+spinach,Isorhamnetin 3-sophoroside 7-glucoside,COC1=CC(=CC=C1O)C1=C(OC2OC(CO)C(O)C(O)C2OC2OC(CO)C(O)C(O)C2O)C(=O)C2=C(O)C=C(OC3OC(CO)C(O)C(O)C3O)C=C2O1
+many foods,Didymin,COC1=CC=C(C=C1)C1CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+some of which are citrus,Didymin,COC1=CC=C(C=C1)C1CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+tea,Didymin,COC1=CC=C(C=C1)C1CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+sweet orange,Didymin,COC1=CC=C(C=C1)C1CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+grapefruit,Didymin,COC1=CC=C(C=C1)C1CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+tea,Isotheaflavin,OC1CC2=C(O)C=C(O)C=C2OC1C1=CC(O)=C(O)C2=C1C=C(C=C(O)C2=O)C1OC2=CC(O)=CC(O)=C2CC1O
+scarlet bean,Isoferreirin,COC1=C(C=CC(O)=C1)C1COC2=CC(O)=CC(O)=C2C1=O
+lima bean,Isoferreirin,COC1=C(C=CC(O)=C1)C1COC2=CC(O)=CC(O)=C2C1=O
+fruits,Isoferreirin,COC1=C(C=CC(O)=C1)C1COC2=CC(O)=CC(O)=C2C1=O
+many foods,Formononetin 7-(6''-malonylglucoside),COC1=CC=C(C=C1)C1=COC2=CC(OC3OC(COC(=O)CC(O)=O)C(O)C(O)C3O)=CC=C2C1=O
+some of which are herbs,Formononetin 7-(6''-malonylglucoside),COC1=CC=C(C=C1)C1=COC2=CC(OC3OC(COC(=O)CC(O)=O)C(O)C(O)C3O)=CC=C2C1=O
+spices,Formononetin 7-(6''-malonylglucoside),COC1=CC=C(C=C1)C1=COC2=CC(OC3OC(COC(=O)CC(O)=O)C(O)C(O)C3O)=CC=C2C1=O
+chickpea,Formononetin 7-(6''-malonylglucoside),COC1=CC=C(C=C1)C1=COC2=CC(OC3OC(COC(=O)CC(O)=O)C(O)C(O)C3O)=CC=C2C1=O
+pulses,Formononetin 7-(6''-malonylglucoside),COC1=CC=C(C=C1)C1=COC2=CC(OC3OC(COC(=O)CC(O)=O)C(O)C(O)C3O)=CC=C2C1=O
+tea,Formononetin 7-(6''-malonylglucoside),COC1=CC=C(C=C1)C1=COC2=CC(OC3OC(COC(=O)CC(O)=O)C(O)C(O)C3O)=CC=C2C1=O
+herbs,Trigoforin,CC1=CC2=C(C=C1)C(C)=C(C)C(=O)O2
+spices,Trigoforin,CC1=CC2=C(C=C1)C(C)=C(C)C(=O)O2
+fenugreek,Trigoforin,CC1=CC2=C(C=C1)C(C)=C(C)C(=O)O2
+many foods,Kaempferol,OC1=CC=C(C=C1)C1=C(O)C(=O)C2=C(O1)C=C(O)C=C2O
+some of which are peppermint,Kaempferol,OC1=CC=C(C=C1)C1=C(O)C(=O)C2=C(O1)C=C(O)C=C2O
+mexican groundcherry,Kaempferol,OC1=CC=C(C=C1)C1=C(O)C(=O)C2=C(O1)C=C(O)C=C2O
+green zucchini,Kaempferol,OC1=CC=C(C=C1)C1=C(O)C(=O)C2=C(O1)C=C(O)C=C2O
+wax gourd,Kaempferol,OC1=CC=C(C=C1)C1=C(O)C(=O)C2=C(O1)C=C(O)C=C2O
+many foods,Kaempferol 3-glucuronide,OC1C(O)C(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)OC(C1O)C(O)=O
+some of which are dill,Kaempferol 3-glucuronide,OC1C(O)C(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)OC(C1O)C(O)=O
+fennel,Kaempferol 3-glucuronide,OC1C(O)C(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)OC(C1O)C(O)=O
+strawberry,Kaempferol 3-glucuronide,OC1C(O)C(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)OC(C1O)C(O)=O
+green bean,Kaempferol 3-glucuronide,OC1C(O)C(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)OC(C1O)C(O)=O
+many foods,Kaempferol 7-rhamnofuranoside,CC(O)C1OC(OC2=CC(O)=C3C(OC(=C(O)C3=O)C3=CC=C(O)C=C3)=C2)C(O)C1O
+some of which are pulses,Kaempferol 7-rhamnofuranoside,CC(O)C1OC(OC2=CC(O)=C3C(OC(=C(O)C3=O)C3=CC=C(O)C=C3)=C2)C(O)C1O
+mung bean,Kaempferol 7-rhamnofuranoside,CC(O)C1OC(OC2=CC(O)=C3C(OC(=C(O)C3=O)C3=CC=C(O)C=C3)=C2)C(O)C1O
+herbs,Kaempferol 7-rhamnofuranoside,CC(O)C1OC(OC2=CC(O)=C3C(OC(=C(O)C3=O)C3=CC=C(O)C=C3)=C2)C(O)C1O
+spices,Kaempferol 7-rhamnofuranoside,CC(O)C1OC(OC2=CC(O)=C3C(OC(=C(O)C3=O)C3=CC=C(O)C=C3)=C2)C(O)C1O
+alcoholic beverages,Kaempferol 7-rhamnofuranoside,CC(O)C1OC(OC2=CC(O)=C3C(OC(=C(O)C3=O)C3=CC=C(O)C=C3)=C2)C(O)C1O
+many foods,Kaempferol 3-arabinoside,OCC1OC(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)C(O)C1O
+some of which are jute,Kaempferol 3-arabinoside,OCC1OC(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)C(O)C1O
+pear,Kaempferol 3-arabinoside,OCC1OC(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)C(O)C1O
+nuts,Kaempferol 3-arabinoside,OCC1OC(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)C(O)C1O
+common walnut,Kaempferol 3-arabinoside,OCC1OC(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)C(O)C1O
+jackfruit,Mulberrin,CC(C)=CCC1=C2OC(=C(CC=C(C)C)C(=O)C2=C(O)C=C1O)C1=C(O)C=C(O)C=C1
+fruits,Mulberrin,CC(C)=CCC1=C2OC(=C(CC=C(C)C)C(=O)C2=C(O)C=C1O)C1=C(O)C=C(O)C=C1
+fruits,Garcinone B,CC(C)=CCC1=C(O)C=C2OC3=C(C(=O)C2=C1O)C1=C(OC(C)(C)C=C1)C(O)=C3
+purple mangosteen,Garcinone B,CC(C)=CCC1=C(O)C=C2OC3=C(C(=O)C2=C1O)C1=C(OC(C)(C)C=C1)C(O)=C3
+fruits,Garcinone C,CC(C)=CCC1=C(O)C2=C(OC3=CC(O)=C(O)C(CCC(C)(C)O)=C3C2=O)C=C1O
+purple mangosteen,Garcinone C,CC(C)=CCC1=C(O)C2=C(OC3=CC(O)=C(O)C(CCC(C)(C)O)=C3C2=O)C=C1O
+lemon,Limocitrin,COC1=CC(=CC=C1O)C1=C(O)C(=O)C2=C(O1)C(OC)=C(O)C=C2O
+citrus,Limocitrin,COC1=CC(=CC=C1O)C1=C(O)C(=O)C2=C(O1)C(OC)=C(O)C=C2O
+lemon,Limocitrin 3-glucoside,COC1=C(O)C=CC(=C1)C1=C(OC2OC(CO)C(O)C(O)C2O)C(=O)C2=C(O1)C(OC)=C(O)C=C2O
+citrus,Limocitrin 3-glucoside,COC1=C(O)C=CC(=C1)C1=C(OC2OC(CO)C(O)C(O)C2O)C(=O)C2=C(O1)C(OC)=C(O)C=C2O
+many foods,Liquiritigenin,OC1=CC=C(C=C1)C1CC(=O)C2=C(O1)C=C(O)C=C2
+some of which are sorrel,Liquiritigenin,OC1=CC=C(C=C1)C1CC(=O)C2=C(O1)C=C(O)C=C2
+roselle,Liquiritigenin,OC1=CC=C(C=C1)C1CC(=O)C2=C(O1)C=C(O)C=C2
+pepper (c,Liquiritigenin,OC1=CC=C(C=C1)C1CC(=O)C2=C(O1)C=C(O)C=C2
+many foods,Galangin,OC1=CC(O)=C2C(OC(=C(O)C2=O)C2=CC=CC=C2)=C1
+some of which are apple,Galangin,OC1=CC(O)=C2C(OC(=C(O)C2=O)C2=CC=CC=C2)=C1
+garden onion (variety),Galangin,OC1=CC(O)=C2C(OC(=C(O)C2=O)C2=CC=CC=C2)=C1
+sweet orange,Galangin,OC1=CC(O)=C2C(OC(=C(O)C2=O)C2=CC=CC=C2)=C1
+grape wine,Galangin,OC1=CC(O)=C2C(OC(=C(O)C2=O)C2=CC=CC=C2)=C1
+mexican oregano,3-Methylgalangin,COC1=C(OC2=CC(O)=CC(O)=C2C1=O)C1=CC=CC=C1
+herbs,3-Methylgalangin,COC1=C(OC2=CC(O)=CC(O)=C2C1=O)C1=CC=CC=C1
+spices,3-Methylgalangin,COC1=C(OC2=CC(O)=CC(O)=C2C1=O)C1=CC=CC=C1
+many foods,Sanguiin H6,OC1=CC(=CC(O)=C1O)C(=O)OC1OC2COC(=O)C3=C(C(O)=C(O)C(O)=C3)C3=C(C(OC4=CC(=CC(O)=C4O)C(=O)OC4OC5COC(=O)C6=C(C(O)=C(O)C(O)=C6)C6=C(C=C(O)C(O)=C6O)C(=O)OC5C5OC(=O)C6=CC(O)=C(O)C(O)=C6C6=C(O)C(O)=C(O)C=C6C(=O)OC45)=C(O)C(O)=C3O)C(=O)OC2C2OC(=O)C3=CC(O)=C(O)C(O)=C3C3=C(O)C(O)=C(O)C=C3C(=O)OC12
+some of which are herbs,Sanguiin H6,OC1=CC(=CC(O)=C1O)C(=O)OC1OC2COC(=O)C3=C(C(O)=C(O)C(O)=C3)C3=C(C(OC4=CC(=CC(O)=C4O)C(=O)OC4OC5COC(=O)C6=C(C(O)=C(O)C(O)=C6)C6=C(C=C(O)C(O)=C6O)C(=O)OC5C5OC(=O)C6=CC(O)=C(O)C(O)=C6C6=C(O)C(O)=C(O)C=C6C(=O)OC45)=C(O)C(O)=C3O)C(=O)OC2C2OC(=O)C3=CC(O)=C(O)C(O)=C3C3=C(O)C(O)=C(O)C=C3C(=O)OC12
+spices,Sanguiin H6,OC1=CC(=CC(O)=C1O)C(=O)OC1OC2COC(=O)C3=C(C(O)=C(O)C(O)=C3)C3=C(C(OC4=CC(=CC(O)=C4O)C(=O)OC4OC5COC(=O)C6=C(C(O)=C(O)C(O)=C6)C6=C(C=C(O)C(O)=C6O)C(=O)OC5C5OC(=O)C6=CC(O)=C(O)C(O)=C6C6=C(O)C(O)=C(O)C=C6C(=O)OC45)=C(O)C(O)=C3O)C(=O)OC2C2OC(=O)C3=CC(O)=C(O)C(O)=C3C3=C(O)C(O)=C(O)C=C3C(=O)OC12
+tea,Sanguiin H6,OC1=CC(=CC(O)=C1O)C(=O)OC1OC2COC(=O)C3=C(C(O)=C(O)C(O)=C3)C3=C(C(OC4=CC(=CC(O)=C4O)C(=O)OC4OC5COC(=O)C6=C(C(O)=C(O)C(O)=C6)C6=C(C=C(O)C(O)=C6O)C(=O)OC5C5OC(=O)C6=CC(O)=C(O)C(O)=C6C6=C(O)C(O)=C(O)C=C6C(=O)OC45)=C(O)C(O)=C3O)C(=O)OC2C2OC(=O)C3=CC(O)=C(O)C(O)=C3C3=C(O)C(O)=C(O)C=C3C(=O)OC12
+fruits,Sanguiin H6,OC1=CC(=CC(O)=C1O)C(=O)OC1OC2COC(=O)C3=C(C(O)=C(O)C(O)=C3)C3=C(C(OC4=CC(=CC(O)=C4O)C(=O)OC4OC5COC(=O)C6=C(C(O)=C(O)C(O)=C6)C6=C(C=C(O)C(O)=C6O)C(=O)OC5C5OC(=O)C6=CC(O)=C(O)C(O)=C6C6=C(O)C(O)=C(O)C=C6C(=O)OC45)=C(O)C(O)=C3O)C(=O)OC2C2OC(=O)C3=CC(O)=C(O)C(O)=C3C3=C(O)C(O)=C(O)C=C3C(=O)OC12
+red raspberry,Sanguiin H6,OC1=CC(=CC(O)=C1O)C(=O)OC1OC2COC(=O)C3=C(C(O)=C(O)C(O)=C3)C3=C(C(OC4=CC(=CC(O)=C4O)C(=O)OC4OC5COC(=O)C6=C(C(O)=C(O)C(O)=C6)C6=C(C=C(O)C(O)=C6O)C(=O)OC5C5OC(=O)C6=CC(O)=C(O)C(O)=C6C6=C(O)C(O)=C(O)C=C6C(=O)OC45)=C(O)C(O)=C3O)C(=O)OC2C2OC(=O)C3=CC(O)=C(O)C(O)=C3C3=C(O)C(O)=C(O)C=C3C(=O)OC12
+many foods,6''-Malonylgenistin,OC1C(O)C(COC(=O)CC(O)=O)OC(OC2=CC3=C(C(O)=C2)C(=O)C(=CO3)C2=CC=C(O)C=C2)C1O
+some of which are soy bean,6''-Malonylgenistin,OC1C(O)C(COC(=O)CC(O)=O)OC(OC2=CC3=C(C(O)=C2)C(=O)C(=CO3)C2=CC=C(O)C=C2)C1O
+soy sauce,6''-Malonylgenistin,OC1C(O)C(COC(=O)CC(O)=O)OC(OC2=CC3=C(C(O)=C2)C(=O)C(=CO3)C2=CC=C(O)C=C2)C1O
+white lupine,6''-Malonylgenistin,OC1C(O)C(COC(=O)CC(O)=O)OC(OC2=CC3=C(C(O)=C2)C(=O)C(=CO3)C2=CC=C(O)C=C2)C1O
+miso,6''-Malonylgenistin,OC1C(O)C(COC(=O)CC(O)=O)OC(OC2=CC3=C(C(O)=C2)C(=O)C(=CO3)C2=CC=C(O)C=C2)C1O
+many foods,(S)-Naringenin,[H][C@]1(CC(=O)C2=C(O1)C=C(O)C=C2O)C1=CC=C(O)C=C1
+some of which are black mulberry,(S)-Naringenin,[H][C@]1(CC(=O)C2=C(O1)C=C(O)C=C2O)C1=CC=C(O)C=C1
+european cranberry,(S)-Naringenin,[H][C@]1(CC(=O)C2=C(O1)C=C(O)C=C2O)C1=CC=C(O)C=C1
+shallot,(S)-Naringenin,[H][C@]1(CC(=O)C2=C(O1)C=C(O)C=C2O)C1=CC=C(O)C=C1
+mexican groundcherry,(S)-Naringenin,[H][C@]1(CC(=O)C2=C(O1)C=C(O)C=C2O)C1=CC=C(O)C=C1
+safflower,Safflor Yellow A,OCC1OC2C(OC3=C2C(=O)C(C(=O)\C=C\C2=CC=C(O)C=C2)=C(O)C3(O)C2OC(CO)C(O)C(O)C2O)C(O)C1O
+fats,Safflor Yellow A,OCC1OC2C(OC3=C2C(=O)C(C(=O)\C=C\C2=CC=C(O)C=C2)=C(O)C3(O)C2OC(CO)C(O)C(O)C2O)C(O)C1O
+oils,Safflor Yellow A,OCC1OC2C(OC3=C2C(=O)C(C(=O)\C=C\C2=CC=C(O)C=C2)=C(O)C3(O)C2OC(CO)C(O)C(O)C2O)C(O)C1O
+herbs,Safflor Yellow A,OCC1OC2C(OC3=C2C(=O)C(C(=O)\C=C\C2=CC=C(O)C=C2)=C(O)C3(O)C2OC(CO)C(O)C(O)C2O)C(O)C1O
+spices,Safflor Yellow A,OCC1OC2C(OC3=C2C(=O)C(C(=O)\C=C\C2=CC=C(O)C=C2)=C(O)C3(O)C2OC(CO)C(O)C(O)C2O)C(O)C1O
+pulses,Xenognosin A,COC1=C(C\C=C\C2=CC=C(O)C=C2)C=CC(O)=C1
+common pea,Xenognosin A,COC1=C(C\C=C\C2=CC=C(O)C=C2)C=CC(O)=C1
+many foods,Nobiletin,COC1=CC=C(C=C1OC)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(OC)=C2OC
+some of which are sweet bay,Nobiletin,COC1=CC=C(C=C1OC)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(OC)=C2OC
+citrus,Nobiletin,COC1=CC=C(C=C1OC)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(OC)=C2OC
+lemon,Nobiletin,COC1=CC=C(C=C1OC)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(OC)=C2OC
+grapefruit,Nobiletin,COC1=CC=C(C=C1OC)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(OC)=C2OC
+many foods,Eriodictyol 7-glucoside,OCC1OC(OC2=CC3=C(C(=O)CC(O3)C3=CC=C(O)C(O)=C3)C(O)=C2)C(O)C(O)C1O
+some of which are pomes,Eriodictyol 7-glucoside,OCC1OC(OC2=CC3=C(C(=O)CC(O3)C3=CC=C(O)C(O)=C3)C(O)=C2)C(O)C(O)C1O
+orange mint,Eriodictyol 7-glucoside,OCC1OC(OC2=CC3=C(C(=O)CC(O3)C3=CC=C(O)C(O)=C3)C(O)=C2)C(O)C(O)C1O
+peppermint,Eriodictyol 7-glucoside,OCC1OC(OC2=CC3=C(C(=O)CC(O3)C3=CC=C(O)C(O)=C3)C(O)=C2)C(O)C(O)C1O
+tea,Eriodictyol 7-glucoside,OCC1OC(OC2=CC3=C(C(=O)CC(O3)C3=CC=C(O)C(O)=C3)C(O)=C2)C(O)C(O)C1O
+citrus,"3'-Hydroxy-4',5,6,7,8-pentamethoxyflavone",COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(OC)=C2OC
+many foods,Pebrellin,COC1=C(OC)C=C(C=C1)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(O)=C2O
+some of which are spearmint,Pebrellin,COC1=C(OC)C=C(C=C1)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(O)=C2O
+peppermint,Pebrellin,COC1=C(OC)C=C(C=C1)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(O)=C2O
+pot marjoram,Pebrellin,COC1=C(OC)C=C(C=C1)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(O)=C2O
+herbs,Pebrellin,COC1=C(OC)C=C(C=C1)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(O)=C2O
+spices,Pebrellin,COC1=C(OC)C=C(C=C1)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(O)=C2O
+many foods,Diosmetin 7-rutinoside,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+some of which are sweet orange,Diosmetin 7-rutinoside,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+spearmint,Diosmetin 7-rutinoside,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+rosemary,Diosmetin 7-rutinoside,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+peppermint,Diosmetin 7-rutinoside,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+mushrooms,Amitenone,CC(C)=CCC\C(C)=C\CC\C(C)=C\CC\C(C)=C\CC1=C(O)C(=O)C(CC2=C(O)C(=O)C(C\C=C(/C)CC\C=C(/C)CC\C=C(/C)CCC=C(C)C)=C(O)C2=O)=C(O)C1=O
+many foods,Glycitein,COC1=C(O)C=C2OC=C(C(=O)C2=C1)C1=CC=C(O)C=C1
+some of which are miso,Glycitein,COC1=C(O)C=C2OC=C(C(=O)C2=C1)C1=CC=C(O)C=C1
+soy bean,Glycitein,COC1=C(O)C=C2OC=C(C(=O)C2=C1)C1=CC=C(O)C=C1
+soy milk,Glycitein,COC1=C(O)C=C2OC=C(C(=O)C2=C1)C1=CC=C(O)C=C1
+soy sauce,Glycitein,COC1=C(O)C=C2OC=C(C(=O)C2=C1)C1=CC=C(O)C=C1
+many foods,Undecanoic acid,CCCCCCCCCCC(O)=O
+some of which are coconut,Undecanoic acid,CCCCCCCCCCC(O)=O
+fruits,Undecanoic acid,CCCCCCCCCCC(O)=O
+fats,Undecanoic acid,CCCCCCCCCCC(O)=O
+oils,Undecanoic acid,CCCCCCCCCCC(O)=O
+rice,Undecanoic acid,CCCCCCCCCCC(O)=O
+coriander,Ethyl undecanoate,CCCCCCCCCCC(=O)OCC
+alcoholic beverages such as rum,Ethyl undecanoate,CCCCCCCCCCC(=O)OCC
+whisky,Ethyl undecanoate,CCCCCCCCCCC(=O)OCC
+wine,Ethyl undecanoate,CCCCCCCCCCC(=O)OCC
+fats,"Glycerol 1,2-di-(9Z,12Z-octadecadienoate) 3-octadecanoate",CCCCCCCCCCCCCCCCCC(=O)OCC(COC(=O)CCCCCCC\C=C\C\C=C\CCCCC)OC(=O)CCCCCCC\C=C\C\C=C\CCCCC
+oils,"Glycerol 1,2-di-(9Z,12Z-octadecadienoate) 3-octadecanoate",CCCCCCCCCCCCCCCCCC(=O)OCC(COC(=O)CCCCCCC\C=C\C\C=C\CCCCC)OC(=O)CCCCCCC\C=C\C\C=C\CCCCC
+many foods,N-gamma-L-Glutamyl-L-phenylalanine,NC(CC\C(O)=N\C(CC1=CC=CC=C1)C(O)=O)C(O)=O
+some of which are garlic,N-gamma-L-Glutamyl-L-phenylalanine,NC(CC\C(O)=N\C(CC1=CC=CC=C1)C(O)=O)C(O)=O
+garden onion,N-gamma-L-Glutamyl-L-phenylalanine,NC(CC\C(O)=N\C(CC1=CC=CC=C1)C(O)=O)C(O)=O
+onion-family vegetables,N-gamma-L-Glutamyl-L-phenylalanine,NC(CC\C(O)=N\C(CC1=CC=CC=C1)C(O)=O)C(O)=O
+soft-necked garlic,N-gamma-L-Glutamyl-L-phenylalanine,NC(CC\C(O)=N\C(CC1=CC=CC=C1)C(O)=O)C(O)=O
+pulses,N-gamma-L-Glutamyl-L-tyrosine,NC(CCC(=O)NC(CC1=CC=C(O)C=C1)C(O)=O)C(O)=O
+herbs,Hydroxy-alpha-sanshool,C\C=C/C=C/C=C\CC\C=C\C(\O)=N\CC(C)(C)O
+spices,Hydroxy-alpha-sanshool,C\C=C/C=C/C=C\CC\C=C\C(\O)=N\CC(C)(C)O
+pulses,N5-Hexanoylspermidine,CCCCCC(=O)N(CCCN)CCCCN
+common pea,N5-Hexanoylspermidine,CCCCCC(=O)N(CCCN)CCCCN
+fruits,Diethyl disulfide,CCSSCC
+alcoholic beverages such as wines,Diethyl malonate,CCOC(=O)CC(=O)OCC
+in fruits such as guava,Diethyl malonate,CCOC(=O)CC(=O)OCC
+melon,Diethyl malonate,CCOC(=O)CC(=O)OCC
+concord grape,Diethyl malonate,CCOC(=O)CC(=O)OCC
+pineapple,Diethyl malonate,CCOC(=O)CC(=O)OCC
+blackberry,Diethyl malonate,CCOC(=O)CC(=O)OCC
+herbs,"(-)-trans-2,5-Diethyltetrahydrofuran",CCC1CCC(CC)O1
+spices,"(-)-trans-2,5-Diethyltetrahydrofuran",CCC1CCC(CC)O1
+herbs,Diisopropyl disulfide,CC(C)SSC(C)C
+spices,Diisopropyl disulfide,CC(C)SSC(C)C
+fruits,Diisopropyl disulfide,CC(C)SSC(C)C
+guava,Diisopropyl disulfide,CC(C)SSC(C)C
+garden tomato,Lycopersiconol,CC(=O)C1C(O)CC2C3CCC4CC(O)CCC4(C)C3CCC12C
+beverages,2-Pyrrolidinone,OC1=CCCN1.O=C1CCCN1
+fruits,Lansiol,CC(CC(C)C(C)(C)C(C)=C)C1CCC2(C)C3CCC4C(C)(C)C(O)CCC4(C)C3=CCC12C
+papaya (Carica papaya),Triacetin,CC(=O)OCC(COC(C)=O)OC(C)=O
+fruits,Triacetin,CC(=O)OCC(COC(C)=O)OC(C)=O
+many foods,Glycerol,OCC(O)CO
+some of which are turmeric,Glycerol,OCC(O)CO
+rowanberry,Glycerol,OCC(O)CO
+arctic blackberry,Glycerol,OCC(O)CO
+kai-lan,Glycerol,OCC(O)CO
+spearmint,Chloroform,ClC(Cl)Cl
+kohlrabi,Cyclohexane,C1CCCCC1
+alcoholic beverages,Lubiminol,CC1C(O)C(O)CC(CO)C11CCC(C1)C(C)=C
+potato,Lubiminol,CC1C(O)C(O)CC(CO)C11CCC(C1)C(C)=C
+ginkgo nuts,Ginkgolide J,CC1C(=O)OC2CC34C5OC(=O)C3(OC3OC(=O)C(O)C43C(C5O)C(C)(C)C)C12O
+fats,Ginkgolide J,CC1C(=O)OC2CC34C5OC(=O)C3(OC3OC(=O)C(O)C43C(C5O)C(C)(C)C)C12O
+oils,Ginkgolide J,CC1C(=O)OC2CC34C5OC(=O)C3(OC3OC(=O)C(O)C43C(C5O)C(C)(C)C)C12O
+nuts,Stigmastentriol,CCC(CC(O)C(C)C1CCC2C3C(O)C=C4CC(O)CCC4(C)C3CCC12C)C(C)C
+croton oil,Tiglic acid,C\C=C(\C)C(O)=O
+in several other natural products,Tiglic acid,C\C=C(\C)C(O)=O
+garden angelica (Angelica archangelica),Angelic acid,C\C=C(\C)C(O)=O
+Umbelliferae,Angelic acid,C\C=C(\C)C(O)=O
+many other plants,Angelic acid,C\C=C(\C)C(O)=O
+asparagus,Asparagusic acid,OC(=O)C1CSSC1
+green vegetables,Asparagusic acid,OC(=O)C1CSSC1
+asparagus,Asparagusic acid syn-S-oxide,OC(=O)[C@@H]1CSS(=O)C1
+green vegetables,Asparagusic acid syn-S-oxide,OC(=O)[C@@H]1CSS(=O)C1
+red beetroot,(S)-2-Azetidinecarboxylic acid,OC(=O)C1CCN1
+common beet,(S)-2-Azetidinecarboxylic acid,OC(=O)C1CCN1
+many foods,L-Asparagine,N[C@@H](CC(N)=O)C(O)=O
+some of which are arrowhead,L-Asparagine,N[C@@H](CC(N)=O)C(O)=O
+black huckleberry,L-Asparagine,N[C@@H](CC(N)=O)C(O)=O
+sourdough,L-Asparagine,N[C@@H](CC(N)=O)C(O)=O
+beech nut,L-Asparagine,N[C@@H](CC(N)=O)C(O)=O
+pomes,Macrophorin D,CC(O)(CC(O)=O)CC(=O)OCC1=CC(=O)C2(CC3C(=C)CCC4C(C)(C)CCCC34C)OC2C1O
+many foods,Tricetin,OC1=CC2=C(C(O)=C1)C(=O)C=C(O2)C1=CC(O)=C(O)C(O)=C1
+some of which are ginkgo nuts,Tricetin,OC1=CC2=C(C(O)=C1)C(=O)C=C(O2)C1=CC(O)=C(O)C(O)=C1
+pulses,Tricetin,OC1=CC2=C(C(O)=C1)C(=O)C=C(O2)C1=CC(O)=C(O)C(O)=C1
+tea,Tricetin,OC1=CC2=C(C(O)=C1)C(=O)C=C(O2)C1=CC(O)=C(O)C(O)=C1
+cereals,Tricetin,OC1=CC2=C(C(O)=C1)C(=O)C=C(O2)C1=CC(O)=C(O)C(O)=C1
+cereal products,Tricetin,OC1=CC2=C(C(O)=C1)C(=O)C=C(O2)C1=CC(O)=C(O)C(O)=C1
+fruits,Lucyoside Q,CC1(C)CC2C3=CCC4C5(C)CCC(O)C(C)(C)C5CCC4(C)C3(C)CCC2(CC1O)C(=O)OC1OC(CO)C(O)C(O)C1O
+fruits,Torvoside C,CC1C2C(CC3C4CC(OC5OC(C)C(O)C(OC6OC(C)C(O)C(O)C6O)C5O)C5CC(O)CCC5(C)C4CCC23C)OC11OCC(C)CC1O
+fruits,Torvoside D,CC1C2C(CC3C4CC(OC5OC(C)C(O)C(OC6OCC(O)C(O)C6O)C5O)C5CC(O)CCC5(C)C4CCC23C)OC11OCC(C)CC1O
+fruits,3-O-Protocatechuoylceanothic acid,CC(=C)C1CCC2(CCC3(C)C(CCC4C5(C)C(CCC34C)C(C)(C)C(OC(=O)C3=CC(O)=C(O)C=C3)C5C(O)=O)C12)C(O)=O
+fruits,"5alpha-Ethoxy-6beta-hydroxy-5,6-dihydrophysalin B",CCOC12CC=CC(=O)C1(C)C1CCC3(O)C(=O)OC4(C)C5CC6(C)C7C(=O)C(OC347)(OCC6C(=O)O5)C1CC2O
+many foods,Chalconaringenin,OC1=CC=C(\C=C\C(=O)C2=C(O)C=C(O)C=C2O)C=C1
+some of which are cherry tomato,Chalconaringenin,OC1=CC=C(\C=C\C(=O)C2=C(O)C=C(O)C=C2O)C=C1
+lettuce,Chalconaringenin,OC1=CC=C(\C=C\C(=O)C2=C(O)C=C(O)C=C2O)C=C1
+greenthread tea,Chalconaringenin,OC1=CC=C(\C=C\C(=O)C2=C(O)C=C(O)C=C2O)C=C1
+lemon,Chalconaringenin,OC1=CC=C(\C=C\C(=O)C2=C(O)C=C(O)C=C2O)C=C1
+many foods,2-Methylbenzaldehyde,CC1=CC=CC=C1C=O
+some of which are alcoholic beverages,2-Methylbenzaldehyde,CC1=CC=CC=C1C=O
+soft-necked garlic,2-Methylbenzaldehyde,CC1=CC=CC=C1C=O
+animal foods,2-Methylbenzaldehyde,CC1=CC=CC=C1C=O
+caraway,2-Methylbenzaldehyde,CC1=CC=CC=C1C=O
+many foods,4-Methylbenzaldehyde,CC1=CC=C(C=O)C=C1
+some of which are tea,4-Methylbenzaldehyde,CC1=CC=C(C=O)C=C1
+caraway,4-Methylbenzaldehyde,CC1=CC=C(C=O)C=C1
+nuts,4-Methylbenzaldehyde,CC1=CC=C(C=O)C=C1
+garden tomato,4-Methylbenzaldehyde,CC1=CC=C(C=O)C=C1
+many foods,"p-Mentha-1,3,5,8-tetraene",CC(=C)C1=CC=C(C)C=C1
+some of which are lemon,"p-Mentha-1,3,5,8-tetraene",CC(=C)C1=CC=C(C)C=C1
+parsley,"p-Mentha-1,3,5,8-tetraene",CC(=C)C1=CC=C(C)C=C1
+spearmint,"p-Mentha-1,3,5,8-tetraene",CC(=C)C1=CC=C(C)C=C1
+roman camomile,"p-Mentha-1,3,5,8-tetraene",CC(=C)C1=CC=C(C)C=C1
+many foods,Xanthoxylin,COC1=CC(O)=C(C(C)=O)C(OC)=C1
+some of which are herbs,Xanthoxylin,COC1=CC(O)=C(C(C)=O)C(OC)=C1
+spices,Xanthoxylin,COC1=CC(O)=C(C(C)=O)C(OC)=C1
+german camomile,Xanthoxylin,COC1=CC(O)=C(C(C)=O)C(OC)=C1
+fats,Xanthoxylin,COC1=CC(O)=C(C(C)=O)C(OC)=C1
+oils,Xanthoxylin,COC1=CC(O)=C(C(C)=O)C(OC)=C1
+pomegranate,Xanthoxylin,COC1=CC(O)=C(C(C)=O)C(OC)=C1
+sweet orange,"2',6'-Dihydroxy-4'-methoxyacetophenone",COC1=CC(O)=C(C(C)=O)C(O)=C1
+fruits,"2',6'-Dihydroxy-4'-methoxyacetophenone",COC1=CC(O)=C(C(C)=O)C(O)=C1
+european plum,"2',6'-Dihydroxy-4'-methoxyacetophenone",COC1=CC(O)=C(C(C)=O)C(O)=C1
+many foods,"2,4,5-Trimethoxybenzaldehyde",COC1=CC(OC)=C(OC)C=C1C=O
+some of which are root vegetables,"2,4,5-Trimethoxybenzaldehyde",COC1=CC(OC)=C(OC)C=C1C=O
+wild carrot,"2,4,5-Trimethoxybenzaldehyde",COC1=CC(OC)=C(OC)C=C1C=O
+herbs,"2,4,5-Trimethoxybenzaldehyde",COC1=CC(OC)=C(OC)C=C1C=O
+spices,"2,4,5-Trimethoxybenzaldehyde",COC1=CC(OC)=C(OC)C=C1C=O
+carrot,"2,4,5-Trimethoxybenzaldehyde",COC1=CC(OC)=C(OC)C=C1C=O
+garden onion,"2,4,6-Trihydroxybenzoic acid",OC(=O)C1=C(O)C=C(O)C=C1O
+onion-family vegetables,"2,4,6-Trihydroxybenzoic acid",OC(=O)C1=C(O)C=C(O)C=C1O
+many foods,2-(4-Methylphenyl)-2-propanol,CC1=CC=C(C=C1)C(C)(C)O
+some of which are nutmeg,2-(4-Methylphenyl)-2-propanol,CC1=CC=C(C=C1)C(C)(C)O
+dill,2-(4-Methylphenyl)-2-propanol,CC1=CC=C(C=C1)C(C)(C)O
+fruits,2-(4-Methylphenyl)-2-propanol,CC1=CC=C(C=C1)C(C)(C)O
+sweet marjoram,2-(4-Methylphenyl)-2-propanol,CC1=CC=C(C=C1)C(C)(C)O
+citrus,1-(1-Methoxy-1-methylethyl)-4-methylbenzene,COC(C)(C)C1=CC=C(C)C=C1
+pepper (spice),1-(1-Methoxy-1-methylethyl)-4-methylbenzene,COC(C)(C)C1=CC=C(C)C=C1
+many foods,"3,6-Epoxy-5,5',6,6'-tetrahydro-b,b-carotene-3',5,5',6'-tetrol",C\C(\C=C\C=C(/C)\C=C\C12OC(CC1(C)C)CC2(C)O)=C/C=C/C=C(\C)/C=C/C=C(\C)/C=C/C1(O)C(C)(C)CC(O)CC1(C)O
+some of which are yellow bell pepper,"3,6-Epoxy-5,5',6,6'-tetrahydro-b,b-carotene-3',5,5',6'-tetrol",C\C(\C=C\C=C(/C)\C=C\C12OC(CC1(C)C)CC2(C)O)=C/C=C/C=C(\C)/C=C/C=C(\C)/C=C/C1(O)C(C)(C)CC(O)CC1(C)O
+orange bell pepper,"3,6-Epoxy-5,5',6,6'-tetrahydro-b,b-carotene-3',5,5',6'-tetrol",C\C(\C=C\C=C(/C)\C=C\C12OC(CC1(C)C)CC2(C)O)=C/C=C/C=C(\C)/C=C/C=C(\C)/C=C/C1(O)C(C)(C)CC(O)CC1(C)O
+red bell pepper,"3,6-Epoxy-5,5',6,6'-tetrahydro-b,b-carotene-3',5,5',6'-tetrol",C\C(\C=C\C=C(/C)\C=C\C12OC(CC1(C)C)CC2(C)O)=C/C=C/C=C(\C)/C=C/C=C(\C)/C=C/C1(O)C(C)(C)CC(O)CC1(C)O
+fruits,"3,6-Epoxy-5,5',6,6'-tetrahydro-b,b-carotene-3',5,5',6'-tetrol",C\C(\C=C\C=C(/C)\C=C\C12OC(CC1(C)C)CC2(C)O)=C/C=C/C=C(\C)/C=C/C=C(\C)/C=C/C1(O)C(C)(C)CC(O)CC1(C)O
+mushrooms,Erinacine G,CC(C)C(=O)CCC1(C)CCC2(C)C3OC4OCC5(O)C(O)C(=CCC2C1=O)C3C4(O)C5O
+many foods,Vanillin,COC1=CC(C=O)=CC=C1O
+some of which are pomes,Vanillin,COC1=CC(C=O)=CC=C1O
+elderberry,Vanillin,COC1=CC(C=O)=CC=C1O
+common cabbage,Vanillin,COC1=CC(C=O)=CC=C1O
+dock,Vanillin,COC1=CC(C=O)=CC=C1O
+pulses; fermented soya hydrolysate (shoyu),Vanillin acetate,COC1=C(OC(C)=O)C=CC(C=O)=C1
+oat,Vanilloside,COC1=C(OC2OC(CO)C(O)C(O)C2O)C=CC(C=O)=C1
+cereals,Vanilloside,COC1=C(OC2OC(CO)C(O)C(O)C2O)C=CC(C=O)=C1
+cereal products,Vanilloside,COC1=C(OC2OC(CO)C(O)C(O)C2O)C=CC(C=O)=C1
+many foods,Gentisic acid,OC(=O)C1=C(O)C=CC(O)=C1
+some of which are common sage,Gentisic acid,OC(=O)C1=C(O)C=CC(O)=C1
+common grape,Gentisic acid,OC(=O)C1=C(O)C=CC(O)=C1
+nutmeg,Gentisic acid,OC(=O)C1=C(O)C=CC(O)=C1
+dill,Gentisic acid,OC(=O)C1=C(O)C=CC(O)=C1
+many foods,"3,5-Dihydroxybenzoic acid",OC(=O)C1=CC(O)=CC(O)=C1
+some of which are peanut,"3,5-Dihydroxybenzoic acid",OC(=O)C1=CC(O)=CC(O)=C1
+pulses,"3,5-Dihydroxybenzoic acid",OC(=O)C1=CC(O)=CC(O)=C1
+nuts,"3,5-Dihydroxybenzoic acid",OC(=O)C1=CC(O)=CC(O)=C1
+beer,"3,5-Dihydroxybenzoic acid",OC(=O)C1=CC(O)=CC(O)=C1
+many foods,Phloretic acid,OC(=O)CCC1=CC=C(O)C=C1
+some of which are arrowroot,Phloretic acid,OC(=O)CCC1=CC=C(O)C=C1
+olive,Phloretic acid,OC(=O)CCC1=CC=C(O)C=C1
+avocado,Phloretic acid,OC(=O)CCC1=CC=C(O)C=C1
+peanut,Phloretic acid,OC(=O)CCC1=CC=C(O)C=C1
+peppermint,"1,4-Dimethoxybenzene",COC1=CC=C(OC)C=C1
+many foods,2-Methoxy-4-vinylphenol,COC1=CC(C=C)=CC=C1O
+some of which are asparagus,2-Methoxy-4-vinylphenol,COC1=CC(C=C)=CC=C1O
+coffee,2-Methoxy-4-vinylphenol,COC1=CC(C=C)=CC=C1O
+sweet orange,2-Methoxy-4-vinylphenol,COC1=CC(C=C)=CC=C1O
+wild carrot,2-Methoxy-4-vinylphenol,COC1=CC(C=C)=CC=C1O
+green vegetables,"2,6-Dimethoxy-1,4-benzoquinone",COC1=CC(=O)C=C(OC)C1=O
+common wheat,"2,6-Dimethoxy-1,4-benzoquinone",COC1=CC(=O)C=C(OC)C1=O
+many foods,Diosmetin,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(O)C=C2O
+some of which are spearmint,Diosmetin,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(O)C=C2O
+citrus,Diosmetin,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(O)C=C2O
+rosemary,Diosmetin,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(O)C=C2O
+common thyme,Diosmetin,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(O)C=C2O
+fishes,"2,6-Dimethoxy-4-methylphenol",COC1=CC(C)=CC(OC)=C1O
+animal foods,"2,6-Dimethoxy-4-methylphenol",COC1=CC(C)=CC(OC)=C1O
+cashew nut,2-Hydroxy-6-pentadecylbenzoic acid,CCCCCCCCCCCCCCCC1=CC=CC(O)=C1C(O)=O
+fats,2-Hydroxy-6-pentadecylbenzoic acid,CCCCCCCCCCCCCCCC1=CC=CC(O)=C1C(O)=O
+oils,2-Hydroxy-6-pentadecylbenzoic acid,CCCCCCCCCCCCCCCC1=CC=CC(O)=C1C(O)=O
+anise,4-Methoxybenzaldehyde,COC1=CC=C(C=O)C=C1
+from which it gets its name,4-Methoxybenzaldehyde,COC1=CC=C(C=O)C=C1
+alcoholic beverages,Octacosanal,CCCCCCCCCCCCCCCCCCCCCCCCCCCC=O
+brassicas,Octacosanal,CCCCCCCCCCCCCCCCCCCCCCCCCCCC=O
+fruits,Octacosanal,CCCCCCCCCCCCCCCCCCCCCCCCCCCC=O
+fruits,Hexacosanal,CCCCCCCCCCCCCCCCCCCCCCCCCC=O
+many foods,Hydroquinone,OC1=CC=C(O)C=C1
+some of which are kai-lan,Hydroquinone,OC1=CC=C(O)C=C1
+agar,Hydroquinone,OC1=CC=C(O)C=C1
+red bell pepper,Hydroquinone,OC1=CC=C(O)C=C1
+jostaberry,Hydroquinone,OC1=CC=C(O)C=C1
+sweet marjoram,Mequinol,COC1=CC=C(O)C=C1
+anise,Mequinol,COC1=CC=C(O)C=C1
+many foods,Cinnamyl alcohol,OCC=CC1=CC=CC=C1
+some of which are papaya,Cinnamyl alcohol,OCC=CC1=CC=CC=C1
+kumquat,Cinnamyl alcohol,OCC=CC1=CC=CC=C1
+german camomile,Cinnamyl alcohol,OCC=CC1=CC=CC=C1
+common mushroom,Cinnamyl alcohol,OCC=CC1=CC=CC=C1
+many foods,trans-Cinnamyl alcohol,OC\C=C\C1=CC=CC=C1
+some of which are chinese mustard,trans-Cinnamyl alcohol,OC\C=C\C1=CC=CC=C1
+italian sweet red pepper,trans-Cinnamyl alcohol,OC\C=C\C1=CC=CC=C1
+alfalfa,trans-Cinnamyl alcohol,OC\C=C\C1=CC=CC=C1
+canada blueberry,trans-Cinnamyl alcohol,OC\C=C\C1=CC=CC=C1
+many foods,Cinnamyl acetate,CC(=O)OC\C=C/C1=CC=CC=C1
+some of which are chinese cinnamon,Cinnamyl acetate,CC(=O)OC\C=C/C1=CC=CC=C1
+fruits,Cinnamyl acetate,CC(=O)OC\C=C/C1=CC=CC=C1
+sweet bay,Cinnamyl acetate,CC(=O)OC\C=C/C1=CC=CC=C1
+ceylon cinnamon,Cinnamyl acetate,CC(=O)OC\C=C/C1=CC=CC=C1
+many foods,Phenol,OC1=CC=CC=C1
+some of which are sweet marjoram,Phenol,OC1=CC=CC=C1
+highbush blueberry,Phenol,OC1=CC=CC=C1
+orange bell pepper,Phenol,OC1=CC=CC=C1
+tamarind,Phenol,OC1=CC=CC=C1
+herbs,Acetylsalicylic acid,CC(=O)OC1=CC=CC=C1C(O)=O
+spices,Acetylsalicylic acid,CC(=O)OC1=CC=CC=C1C(O)=O
+many foods,Anthranilic acid,NC1=CC=CC=C1C(O)=O
+some of which are butternut squash,Anthranilic acid,NC1=CC=CC=C1C(O)=O
+sunflower,Anthranilic acid,NC1=CC=CC=C1C(O)=O
+ginger,Anthranilic acid,NC1=CC=CC=C1C(O)=O
+hyssop,Anthranilic acid,NC1=CC=CC=C1C(O)=O
+fishes,"2-Amino-3-methylimidazo[4,5-f]quinoline",CN1C(N)=NC2=C1C=CC1=NC=CC=C21
+animal foods,"2-Amino-3-methylimidazo[4,5-f]quinoline",CN1C(N)=NC2=C1C=CC1=NC=CC=C21
+fishes,"2-Amino-3,4-dimethylimidazo[4,5-f]quinoline",CN1C(N)=NC2=C1C(C)=CC1=C2C=CC=N1
+animal foods,"2-Amino-3,4-dimethylimidazo[4,5-f]quinoline",CN1C(N)=NC2=C1C(C)=CC1=C2C=CC=N1
+many foods,"(R)-2,4-Dihydroxy-7-methoxy-2H-1,4-benzoxazin-3(4H)-one 2-glucoside",COC1=CC2=C(C=C1)N(O)C(=O)C(OC1OC(CO)C(O)C(O)C1O)O2
+some of which are corn,"(R)-2,4-Dihydroxy-7-methoxy-2H-1,4-benzoxazin-3(4H)-one 2-glucoside",COC1=CC2=C(C=C1)N(O)C(=O)C(OC1OC(CO)C(O)C(O)C1O)O2
+fats,"(R)-2,4-Dihydroxy-7-methoxy-2H-1,4-benzoxazin-3(4H)-one 2-glucoside",COC1=CC2=C(C=C1)N(O)C(=O)C(OC1OC(CO)C(O)C(O)C1O)O2
+oils,"(R)-2,4-Dihydroxy-7-methoxy-2H-1,4-benzoxazin-3(4H)-one 2-glucoside",COC1=CC2=C(C=C1)N(O)C(=O)C(OC1OC(CO)C(O)C(O)C1O)O2
+common wheat,"(R)-2,4-Dihydroxy-7-methoxy-2H-1,4-benzoxazin-3(4H)-one 2-glucoside",COC1=CC2=C(C=C1)N(O)C(=O)C(OC1OC(CO)C(O)C(O)C1O)O2
+cereals,"(R)-2,4-Dihydroxy-7-methoxy-2H-1,4-benzoxazin-3(4H)-one 2-glucoside",COC1=CC2=C(C=C1)N(O)C(=O)C(OC1OC(CO)C(O)C(O)C1O)O2
+cereal products,"(R)-2,4-Dihydroxy-7-methoxy-2H-1,4-benzoxazin-3(4H)-one 2-glucoside",COC1=CC2=C(C=C1)N(O)C(=O)C(OC1OC(CO)C(O)C(O)C1O)O2
+trace amounts in the brains of mammals,Tryptamine,NCCC1=CNC2=CC=CC=C12
+is believed to play a role as a neuromodulator or neurotransmitter,Tryptamine,NCCC1=CNC2=CC=CC=C12
+mung bean,Urocanic acid,OC(=O)\C=C/C1=CN=CN1
+many foods,"5-Ethyl-2,3-dimethylpyrazine",CCC1=CN=C(C)C(C)=N1
+some of which are green bell pepper,"5-Ethyl-2,3-dimethylpyrazine",CCC1=CN=C(C)C(C)=N1
+herbs,"5-Ethyl-2,3-dimethylpyrazine",CCC1=CN=C(C)C(C)=N1
+spices,"5-Ethyl-2,3-dimethylpyrazine",CCC1=CN=C(C)C(C)=N1
+orange bell pepper,"5-Ethyl-2,3-dimethylpyrazine",CCC1=CN=C(C)C(C)=N1
+yellow bell pepper,"5-Ethyl-2,3-dimethylpyrazine",CCC1=CN=C(C)C(C)=N1
+many foods,5-Ethyl-2-methylpyridine,CCC1=CN=C(C)C=C1
+some of which are tea,5-Ethyl-2-methylpyridine,CCC1=CN=C(C)C=C1
+pulses,5-Ethyl-2-methylpyridine,CCC1=CN=C(C)C=C1
+cocoa,5-Ethyl-2-methylpyridine,CCC1=CN=C(C)C=C1
+cocoa products,5-Ethyl-2-methylpyridine,CCC1=CN=C(C)C=C1
+peppermint,5-Ethyl-2-methylpyridine,CCC1=CN=C(C)C=C1
+coffee,2-Ethyl-4-methylthiazole,CCC1=NC(C)=CS1
+coffee products,2-Ethyl-4-methylthiazole,CCC1=NC(C)=CS1
+animal foods,2-Ethyl-4-methylthiazole,CCC1=NC(C)=CS1
+green vegetables,2-Ethyl-4-methylthiazole,CCC1=NC(C)=CS1
+coffee,4-Ethyl-2-methylthiazole,CCC1=CSC(C)=N1
+coffee products,4-Ethyl-2-methylthiazole,CCC1=CSC(C)=N1
+animal foods,4-Ethyl-2-methylthiazole,CCC1=CSC(C)=N1
+animal foods,2-Ethyl-5-methylthiophene,CCC1=CC=C(C)S1
+many foods,3-Ethylpyridine,CCC1=CC=CN=C1
+some of which are animal foods,3-Ethylpyridine,CCC1=CC=CN=C1
+alcoholic beverages,3-Ethylpyridine,CCC1=CC=CN=C1
+fishes,3-Ethylpyridine,CCC1=CC=CN=C1
+coffee,3-Ethylpyridine,CCC1=CC=CN=C1
+coffee products,3-Ethylpyridine,CCC1=CC=CN=C1
+many foods,Indole-beta-carboxylic acid,OC(=O)C1=CNC2=CC=CC=C12
+some of which are brussel sprouts,Indole-beta-carboxylic acid,OC(=O)C1=CNC2=CC=CC=C12
+pomes,Indole-beta-carboxylic acid,OC(=O)C1=CNC2=CC=CC=C12
+pulses,Indole-beta-carboxylic acid,OC(=O)C1=CNC2=CC=CC=C12
+cucumber,Indole-beta-carboxylic acid,OC(=O)C1=CNC2=CC=CC=C12
+many foods,Indole-3-methyl acetate,COC(=O)CC1=CNC2=C1C=CC=C2
+some of which are gram bean,Indole-3-methyl acetate,COC(=O)CC1=CNC2=C1C=CC=C2
+yellow wax bean,Indole-3-methyl acetate,COC(=O)CC1=CNC2=C1C=CC=C2
+common bean,Indole-3-methyl acetate,COC(=O)CC1=CNC2=C1C=CC=C2
+sweet orange,Indole-3-methyl acetate,COC(=O)CC1=CNC2=C1C=CC=C2
+many foods,1H-Indole-3-acetamide,NC(=O)CC1=CNC2=CC=CC=C12
+some of which are elderberry,1H-Indole-3-acetamide,NC(=O)CC1=CNC2=CC=CC=C12
+barley,1H-Indole-3-acetamide,NC(=O)CC1=CNC2=CC=CC=C12
+american cranberry,1H-Indole-3-acetamide,NC(=O)CC1=CNC2=CC=CC=C12
+herbs,1H-Indole-3-acetamide,NC(=O)CC1=CNC2=CC=CC=C12
+spices,1H-Indole-3-acetamide,NC(=O)CC1=CNC2=CC=CC=C12
+lentils,3-(1H-Indol-3-yl)-2-propenoic acid,OC(=O)\C=C/C1=CNC2=C1C=CC=C2
+pulses,3-(1H-Indol-3-yl)-2-propenoic acid,OC(=O)\C=C/C1=CNC2=C1C=CC=C2
+many foods,1H-Indole-3-methanol,OCC1=CNC2=CC=CC=C12
+some of which are broccoli,1H-Indole-3-methanol,OCC1=CNC2=CC=CC=C12
+brassicas,1H-Indole-3-methanol,OCC1=CNC2=CC=CC=C12
+cabbage,1H-Indole-3-methanol,OCC1=CNC2=CC=CC=C12
+brussel sprouts,1H-Indole-3-methanol,OCC1=CNC2=CC=CC=C12
+barley,1H-Indole-3-methanamine,NCC1=CNC2=CC=CC=C12
+cereals,1H-Indole-3-methanamine,NCC1=CNC2=CC=CC=C12
+cereal products,1H-Indole-3-methanamine,NCC1=CNC2=CC=CC=C12
+common pea,1H-Indole-3-propanoic acid,OC(=O)CCC1=CNC2=CC=CC=C12
+green vegetables,Dantron,OC1=CC=CC2=C1C(=O)C1=C(C=CC=C1O)C2=O
+many foods,Procyanidin B1,O[C@H]1CC2=C(O)C=C(O)C([C@@H]3[C@@H](O)[C@H](OC4=CC(O)=CC(O)=C34)C3=CC=C(O)C(O)=C3)=C2O[C@@H]1C1=CC=C(O)C(O)=C1
+some of which are common bean,Procyanidin B1,O[C@H]1CC2=C(O)C=C(O)C([C@@H]3[C@@H](O)[C@H](OC4=CC(O)=CC(O)=C34)C3=CC=C(O)C(O)=C3)=C2O[C@@H]1C1=CC=C(O)C(O)=C1
+green bell pepper,Procyanidin B1,O[C@H]1CC2=C(O)C=C(O)C([C@@H]3[C@@H](O)[C@H](OC4=CC(O)=CC(O)=C34)C3=CC=C(O)C(O)=C3)=C2O[C@@H]1C1=CC=C(O)C(O)=C1
+common hazelnut,Procyanidin B1,O[C@H]1CC2=C(O)C=C(O)C([C@@H]3[C@@H](O)[C@H](OC4=CC(O)=CC(O)=C34)C3=CC=C(O)C(O)=C3)=C2O[C@@H]1C1=CC=C(O)C(O)=C1
+guava,Procyanidin B1,O[C@H]1CC2=C(O)C=C(O)C([C@@H]3[C@@H](O)[C@H](OC4=CC(O)=CC(O)=C34)C3=CC=C(O)C(O)=C3)=C2O[C@@H]1C1=CC=C(O)C(O)=C1
+many foods,4-Hydroxybenzeneacetonitrile,OC1=CC=C(CC#N)C=C1
+some of which are cucumber,4-Hydroxybenzeneacetonitrile,OC1=CC=C(CC#N)C=C1
+strawberry,4-Hydroxybenzeneacetonitrile,OC1=CC=C(CC#N)C=C1
+black-eyed pea,4-Hydroxybenzeneacetonitrile,OC1=CC=C(CC#N)C=C1
+jute,4-Hydroxybenzeneacetonitrile,OC1=CC=C(CC#N)C=C1
+many foods,Herniarin,COC1=CC2=C(C=CC(=O)O2)C=C1
+some of which are caraway,Herniarin,COC1=CC2=C(C=CC(=O)O2)C=C1
+wild celery,Herniarin,COC1=CC2=C(C=CC(=O)O2)C=C1
+barley,Herniarin,COC1=CC2=C(C=CC(=O)O2)C=C1
+fruits,Herniarin,COC1=CC2=C(C=CC(=O)O2)C=C1
+watermelon,N-Acetyl-L-serine,CC(=O)NC(CO)C(O)=O
+fats,9-Pentadecenoic acid,CCCCC\C=C\CCCCCCCC(O)=O
+oils,9-Pentadecenoic acid,CCCCC\C=C\CCCCCCCC(O)=O
+pulses,Saringosterol 3-glucoside,CC(C)C(O)(CCC(C)C1CCC2C3CC=C4CC(CCC4(C)C3CCC12C)OC1OC(CO)C(O)C(O)C1O)C=C
+yellow wax bean,Saringosterol 3-glucoside,CC(C)C(O)(CCC(C)C1CCC2C3CC=C4CC(CCC4(C)C3CCC12C)OC1OC(CO)C(O)C(O)C1O)C=C
+green bean,Saringosterol 3-glucoside,CC(C)C(O)(CCC(C)C1CCC2C3CC=C4CC(CCC4(C)C3CCC12C)OC1OC(CO)C(O)C(O)C1O)C=C
+garden tomato,Isofucosterol glucoside,C\C=C(/CCC(C)C1CCC2C3CC=C4CC(CCC4(C)C3CCC12C)OC1OC(CO)C(O)C(O)C1O)C(C)C
+fruits,2-O-Protocatechuoylalphitolic acid,CC(=C)C1CCC2(CCC3(C)C(CCC4C5(C)CC(OC(=O)C6=CC(O)=C(O)C=C6)C(O)C(C)(C)C5CCC34C)C12)C(O)=O
+fruits,2alpha-Hydroxypyracrenic acid,CC(=C)C1CCC2(CCC3(C)C(CCC4C5(C)CC(O)C(OC(=O)\C=C\C6=CC(O)=C(O)C=C6)C(C)(C)C5CCC34C)C12)C(O)=O
+fats,6-Epi-7-isocucurbic acid glucoside,CC\C=C\CC1C(CC(O)=O)CCC1OC1OC(CO)C(O)C(O)C1O
+oils,6-Epi-7-isocucurbic acid glucoside,CC\C=C\CC1C(CC(O)=O)CCC1OC1OC(CO)C(O)C(O)C1O
+herbs,6-Epi-7-isocucurbic acid glucoside,CC\C=C\CC1C(CC(O)=O)CCC1OC1OC(CO)C(O)C(O)C1O
+spices,6-Epi-7-isocucurbic acid glucoside,CC\C=C\CC1C(CC(O)=O)CCC1OC1OC(CO)C(O)C(O)C1O
+citrus,Unshuoside A,CC(C)=CCCC(O)(COC1OC(CO)C(O)C(O)C1O)C=C
+garlic,Protoisoeruboside B,CC(CCC1(O)OC2CC3C4CC(O)C5CC(CCC5(C)C4CCC3(C)C2C1C)OC1OC(CO)C(OC2OC(CO)C(O)C(OC3OC(CO)C(O)C(O)C3O)C2OC2OC(CO)C(O)C(O)C2O)C(O)C1O)COC1OC(CO)C(O)C(O)C1O
+soft-necked garlic,Protoisoeruboside B,CC(CCC1(O)OC2CC3C4CC(O)C5CC(CCC5(C)C4CCC3(C)C2C1C)OC1OC(CO)C(OC2OC(CO)C(O)C(OC3OC(CO)C(O)C(O)C3O)C2OC2OC(CO)C(O)C(O)C2O)C(O)C1O)COC1OC(CO)C(O)C(O)C1O
+onion-family vegetables,Protoisoeruboside B,CC(CCC1(O)OC2CC3C4CC(O)C5CC(CCC5(C)C4CCC3(C)C2C1C)OC1OC(CO)C(OC2OC(CO)C(O)C(OC3OC(CO)C(O)C(O)C3O)C2OC2OC(CO)C(O)C(O)C2O)C(O)C1O)COC1OC(CO)C(O)C(O)C1O
+fruits,Montecristin,CCCCCCCCCCCC\C=C/CC\C=C/CCC(O)C(O)CCCCCCCCCCC1=CC(C)OC1=O
+cereals,(Z)-13-Oxo-9-octadecenoic acid,CCCCCC(=O)CC\C=C\CCCCCCCC(O)=O
+cereal products,(Z)-13-Oxo-9-octadecenoic acid,CCCCCC(=O)CC\C=C\CCCCCCCC(O)=O
+cereals,(Z)-15-Oxo-11-eicosenoic acid,CCCCCC(=O)CC\C=C\CCCCCCCCCC(O)=O
+cereal products,(Z)-15-Oxo-11-eicosenoic acid,CCCCCC(=O)CC\C=C\CCCCCCCCCC(O)=O
+garden tomato,Diisodityrosine,NC(CC1=CC=C(OC2=CC(CC(N)C(O)=O)=CC(=C2O)C2=C(O)C(OC3=CC=C(CC(N)C(O)=O)C=C3)=CC(CC(N)C(O)=O)=C2)C=C1)C(O)=O
+cereals,(E)-2-Tetracosenoic acid,CCCCCCCCCCCCCCCCCCCCC\C=C\C(O)=O
+cereal products,(E)-2-Tetracosenoic acid,CCCCCCCCCCCCCCCCCCCCC\C=C\C(O)=O
+mango,Mangiferic acid,CC\C=C\CCCC\C=C\CCCCCCCC(O)=O
+fruits,Mangiferic acid,CC\C=C\CCCC\C=C\CCCCCCCC(O)=O
+herbs,8-Dotriacontenoic acid,CCCCCCCCCCCCCCCCCCCCCCC\C=C\CCCCCCC(O)=O
+spices,8-Dotriacontenoic acid,CCCCCCCCCCCCCCCCCCCCCCC\C=C\CCCCCCC(O)=O
+green vegetables,8-Dotriacontenoic acid,CCCCCCCCCCCCCCCCCCCCCCC\C=C\CCCCCCC(O)=O
+animal foods,Pentasine,NC(CCCC[N+]1=CC(CCC(N)C(O)=O)=CC(CCC(N)C(O)=O)=C1\C=C\C(CCC(N)C(O)=O)CCC(N)C(O)=O)C(O)=O
+fruits,Momordol,CCC(CO)C(O)CC(O)C(C)CCC(C)CCCC1(C)C(CC)C(=O)C=CC1(C)O
+many foods,Nicotinic acid,OC(=O)C1=CN=CC=C1
+some of which are cold cut,Nicotinic acid,OC(=O)C1=CN=CC=C1
+garden onion (variety),Nicotinic acid,OC(=O)C1=CN=CC=C1
+napa cabbage,Nicotinic acid,OC(=O)C1=CN=CC=C1
+horseradish tree,Nicotinic acid,OC(=O)C1=CN=CC=C1
+guava,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+papaya,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+strawberry,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+soursop (Annona muricata),Methyl nicotinate,COC(=O)C1=CN=CC=C1
+beer,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+grape brandy,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+coffee,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+roasted filbert,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+roasted peanut,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+Bourbon vanilla,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+many foods,Ethyl hexadecanoate,CCCCCCCCCCCCCCCC(=O)OCC
+some of which are citrus,Ethyl hexadecanoate,CCCCCCCCCCCCCCCC(=O)OCC
+guava,Ethyl hexadecanoate,CCCCCCCCCCCCCCCC(=O)OCC
+cereals,Ethyl hexadecanoate,CCCCCCCCCCCCCCCC(=O)OCC
+cereal products,Ethyl hexadecanoate,CCCCCCCCCCCCCCCC(=O)OCC
+alcoholic beverages,Ethyl hexadecanoate,CCCCCCCCCCCCCCCC(=O)OCC
+root vegetables,Doristerol,[H][C@@]1(CCC2=C3CC[C@@]4([H])C[C@@H](O)CC[C@]4(C)[C@@]3([H])CC[C@]12C)[C@H](C)CCCC(C)C
+many foods,Ethyl salicylate,CCOC(=O)C1=C(O)C=CC=C1
+some of which are black elderberry,Ethyl salicylate,CCOC(=O)C1=C(O)C=CC=C1
+garden tomato,Ethyl salicylate,CCOC(=O)C1=C(O)C=CC=C1
+fruits,Ethyl salicylate,CCOC(=O)C1=C(O)C=CC=C1
+alcoholic beverages,Ethyl salicylate,CCOC(=O)C1=C(O)C=CC=C1
+herbs,Benzyl salicylate,OC1=C(C=CC=C1)C(=O)OCC1=CC=CC=C1
+spices,Benzyl salicylate,OC1=C(C=CC=C1)C(=O)OCC1=CC=CC=C1
+cloves,Benzyl salicylate,OC1=C(C=CC=C1)C(=O)OCC1=CC=CC=C1
+herbs,"2,6-Diisopropyl-3-methylphenol",CC(C)C1=CC=C(C)C(C(C)C)=C1O
+spices,"2,6-Diisopropyl-3-methylphenol",CC(C)C1=CC=C(C)C(C(C)C)=C1O
+herbs,"2,5-Diisopropyl-4-methylphenol",CC(C)C1=CC(O)=C(C=C1C)C(C)C
+spices,"2,5-Diisopropyl-4-methylphenol",CC(C)C1=CC(O)=C(C=C1C)C(C)C
+herbs,"2,5-Diisopropyl-3-methylphenol",CC(C)C1=CC(O)=C(C(C)C)C(C)=C1
+spices,"2,5-Diisopropyl-3-methylphenol",CC(C)C1=CC(O)=C(C(C)C)C(C)=C1
+herbs,"2,4-Diisopropyl-5-methylphenol",CC(C)C1=CC(C(C)C)=C(O)C=C1C
+spices,"2,4-Diisopropyl-5-methylphenol",CC(C)C1=CC(C(C)C)=C(O)C=C1C
+herbs,"2,3-Diisopropyl-5-methylphenol",CC(C)C1=CC(C)=CC(O)=C1C(C)C
+spices,"2,3-Diisopropyl-5-methylphenol",CC(C)C1=CC(C)=CC(O)=C1C(C)C
+pineapple,4-Aminobenzoic acid,NC1=CC=C(C=C1)C(O)=O
+rice,4-Aminobenzoic acid,NC1=CC=C(C=C1)C(O)=O
+many foods,L-Malic acid,O[C@@H](CC(O)=O)C(O)=O
+some of which are mulberry,L-Malic acid,O[C@@H](CC(O)=O)C(O)=O
+black cabbage,L-Malic acid,O[C@@H](CC(O)=O)C(O)=O
+european plum,L-Malic acid,O[C@@H](CC(O)=O)C(O)=O
+fig,L-Malic acid,O[C@@H](CC(O)=O)C(O)=O
+many foods,Ascorbigen,OC1COC2(O)C1OC(=O)C2(O)CC1=CNC2=CC=CC=C12
+some of which are mung bean,Ascorbigen,OC1COC2(O)C1OC(=O)C2(O)CC1=CNC2=CC=CC=C12
+guava,Ascorbigen,OC1COC2(O)C1OC(=O)C2(O)CC1=CNC2=CC=CC=C12
+brassicas,Ascorbigen,OC1COC2(O)C1OC(=O)C2(O)CC1=CNC2=CC=CC=C12
+bitter gourd,Ascorbigen,OC1COC2(O)C1OC(=O)C2(O)CC1=CNC2=CC=CC=C12
+red beetroot,Vulgaxanthin I,NC(=O)CCC(\N=C\C=C1\CC(NC(=C1)C(O)=O)C(O)=O)C(O)=O
+common beet,Vulgaxanthin I,NC(=O)CCC(\N=C\C=C1\CC(NC(=C1)C(O)=O)C(O)=O)C(O)=O
+root vegetables,Vulgaxanthin I,NC(=O)CCC(\N=C\C=C1\CC(NC(=C1)C(O)=O)C(O)=O)C(O)=O
+red beetroot,Vulgaxanthin II,OC(=O)CCC(\N=C\C=C1\CC(NC(=C1)C(O)=O)C(O)=O)C(O)=O
+common beet,Vulgaxanthin II,OC(=O)CCC(\N=C\C=C1\CC(NC(=C1)C(O)=O)C(O)=O)C(O)=O
+root vegetables,Vulgaxanthin II,OC(=O)CCC(\N=C\C=C1\CC(NC(=C1)C(O)=O)C(O)=O)C(O)=O
+red beetroot,Betalamic acid,OC(=O)C1C\C(=C\C=O)C=C(N1)C(O)=O
+common beet,Betalamic acid,OC(=O)C1C\C(=C\C=O)C=C(N1)C(O)=O
+root vegetables,Betalamic acid,OC(=O)C1C\C(=C\C=O)C=C(N1)C(O)=O
+many foods,Nonivamide,CCCCCCCCC(=O)NCC1=CC(OC)=C(O)C=C1
+some of which are yellow bell pepper,Nonivamide,CCCCCCCCC(=O)NCC1=CC(OC)=C(O)C=C1
+pepper (c,Nonivamide,CCCCCCCCC(=O)NCC1=CC(OC)=C(O)C=C1
+citrus,"7,7',8,8'-Tetrahydro-beta,beta-carotene",C\C(CCC1=C(C)CCCC1(C)C)=C/C=C/C(/C)=C/C=C/C=C(\C)/C=C/C=C(\C)CCC1=C(C)CCCC1(C)C
+citrus,(-)-trans-Carveol glucoside,CC(=C)[C@@H]1CC=C(C)[C@H](C1)O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O
+citrus,(+)-trans-Carveol glucoside,CC(=C)[C@H]1CC=C(C)[C@@H](C1)O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O
+fishes,27-Deoxy-5alpha-cyprinol,CC(CO)CCCC(C)C1CCC2C3C(O)CC4CC(O)CCC4(C)C3CC(O)C12C
+herbs,Methylgingerol,CCCCCC(O)CC(=O)CCC1=CC=C(OC)C(OC)=C1
+spices,Methylgingerol,CCCCCC(O)CC(=O)CCC1=CC=C(OC)C(OC)=C1
+ginger,Methylgingerol,CCCCCC(O)CC(=O)CCC1=CC=C(OC)C(OC)=C1
+garden tomato,"1,2-Epoxy-1,2,7,7',8,8',11,12-octahydro-psi,psi-carotene",CC(C)=CCC\C(C)=C\CC\C(C)=C\CC\C(C)=C/C=C/C=C(/C)\C=C/C=C(\C)CC\C=C(/C)CCC1OC1(C)C
+garden tomato,"1,2-Epoxy-1,2,7,7',8,8',11',12'-octahydro-psi,psi-carotene",CC(C)CCC\C(C)=C\CC\C(C)=C\C=C/C(/C)=C\C=C\C=C(\C)CC\C=C(/C)CC\C=C(/C)CCC1OC1(C)C
+star fruit,Cryptochrome,C\C(\C=C\C=C(\C)C1OC2(C)CCCC(C)(C)C2=C1)=C/C=C\C=C(/C)\C=C/C=C(/C)C1OC2(C)CC(O)CC(C)(C)C2=C1
+fruits,Cryptochrome,C\C(\C=C\C=C(\C)C1OC2(C)CCCC(C)(C)C2=C1)=C/C=C\C=C(/C)\C=C/C=C(/C)C1OC2(C)CC(O)CC(C)(C)C2=C1
+peach,Cryptochrome,C\C(\C=C\C=C(\C)C1OC2(C)CCCC(C)(C)C2=C1)=C/C=C\C=C(/C)\C=C/C=C(/C)C1OC2(C)CC(O)CC(C)(C)C2=C1
+fruits,Methyl (xi)-3-nonenoate,CCCCC\C=C/CC(=O)OC
+eggs,Palmidrol,CCCCCCCCCCCCCCCC(=O)NCCO
+pulses,Palmidrol,CCCCCCCCCCCCCCCC(=O)NCCO
+nuts,Palmidrol,CCCCCCCCCCCCCCCC(=O)NCCO
+crustaceans,"(3beta,22E)-26,27-Dinorergosta-5,22-dien-3-ol",CC(C)\C=C/C(C)C1CCC2C3CC=C4CC(O)CCC4(C)C3CCC12C
+animal foods,"2-Amino-3,8-dimethyl-3H-imidazo[4,5-f]quinoxaline",CN1C(N)=NC2=C1C=CC1=C2N=C(C)C=N1
+many foods,Umbelliferone,OC1=CC2=C(C=C1)C=CC(=O)O2
+some of which are macadamia nut,Umbelliferone,OC1=CC2=C(C=C1)C=CC(=O)O2
+silver linden,Umbelliferone,OC1=CC2=C(C=C1)C=CC(=O)O2
+quince,Umbelliferone,OC1=CC2=C(C=C1)C=CC(=O)O2
+capers,Umbelliferone,OC1=CC2=C(C=C1)C=CC(=O)O2
+ucuhuba,Isoelemicin,COC1=CC(\C=C\C)=CC(OC)=C1OC
+herbs,Isoelemicin,COC1=CC(\C=C\C)=CC(OC)=C1OC
+spices,Isoelemicin,COC1=CC(\C=C\C)=CC(OC)=C1OC
+fruits,Mangostanol,COC1=C(O)C=C2OC3=C(C(O)=C4CC(O)C(C)(C)OC4=C3)C(=O)C2=C1CC=C(C)C
+purple mangosteen,Mangostanol,COC1=C(O)C=C2OC3=C(C(O)=C4CC(O)C(C)(C)OC4=C3)C(=O)C2=C1CC=C(C)C
+avocado,Paucine,NCCCC\N=C(/O)\C=C/C1=CC(O)=C(O)C=C1
+fruits,Paucine,NCCCC\N=C(/O)\C=C/C1=CC(O)=C(O)C=C1
+many foods,(S)-[6]-Gingerol,CCCCCC(O)CC(=O)CCC1=CC=C(O)C(OC)=C1
+some of which are caraway,(S)-[6]-Gingerol,CCCCCC(O)CC(=O)CCC1=CC=C(O)C(OC)=C1
+star anise,(S)-[6]-Gingerol,CCCCCC(O)CC(=O)CCC1=CC=C(O)C(OC)=C1
+cumin,(S)-[6]-Gingerol,CCCCCC(O)CC(=O)CCC1=CC=C(O)C(OC)=C1
+ginger,(S)-[6]-Gingerol,CCCCCC(O)CC(=O)CCC1=CC=C(O)C(OC)=C1
+loquat,D-Tartaric acid,O[C@@H]([C@H](O)C(O)=O)C(O)=O
+many foods,L-Tartaric acid,O[C@H]([C@@H](O)C(O)=O)C(O)=O
+some of which are coffee,L-Tartaric acid,O[C@H]([C@@H](O)C(O)=O)C(O)=O
+coffee products,L-Tartaric acid,O[C@H]([C@@H](O)C(O)=O)C(O)=O
+common grape,L-Tartaric acid,O[C@H]([C@@H](O)C(O)=O)C(O)=O
+alcoholic beverages,L-Tartaric acid,O[C@H]([C@@H](O)C(O)=O)C(O)=O
+fruits,L-Tartaric acid,O[C@H]([C@@H](O)C(O)=O)C(O)=O
+bitter gourd,"alpha,alpha-Trehalose",OCC1OC(OC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O
+mushrooms,"alpha,alpha-Trehalose",OCC1OC(OC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O
+garden tomato,"alpha,alpha-Trehalose",OCC1OC(OC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O
+pomes,D-Glucaric acid,OC(C(O)C(O)C(O)=O)C(O)C(O)=O
+citrus,D-Glucaric acid,OC(C(O)C(O)C(O)=O)C(O)C(O)=O
+fruits,Sambubiose,OCC1OC(O)C(OC2OCC(O)C(O)C2O)C(O)C1O
+black elderberry,Sambubiose,OCC1OC(O)C(OC2OCC(O)C(O)C2O)C(O)C1O
+many foods,L-Sorbose,OCC(O)C(O)C(O)C(=O)CO.OCC1OC(O)(CO)C(O)C1O.OCC1(O)OCC(O)C(O)C1O
+some of which are summer savory,L-Sorbose,OCC(O)C(O)C(O)C(=O)CO.OCC1OC(O)(CO)C(O)C1O.OCC1(O)OCC(O)C(O)C1O
+sacred lotus,L-Sorbose,OCC(O)C(O)C(O)C(=O)CO.OCC1OC(O)(CO)C(O)C1O.OCC1(O)OCC(O)C(O)C1O
+pepper (c,L-Sorbose,OCC(O)C(O)C(O)C(=O)CO.OCC1OC(O)(CO)C(O)C1O.OCC1(O)OCC(O)C(O)C1O
+herbs,Asiaticoside B,CC1OC(OC2C(O)C(O)C(OCC3OC(OC(=O)C45CCC(C)(C)CC4C4=CCC6C7(C)CC(O)C(O)C(C)(CO)C7C(O)CC6(C)C4(C)CC5)C(O)C(O)C3O)OC2CO)C(O)C(O)C1O
+spices,Asiaticoside B,CC1OC(OC2C(O)C(O)C(OCC3OC(OC(=O)C45CCC(C)(C)CC4C4=CCC6C7(C)CC(O)C(O)C(C)(CO)C7C(O)CC6(C)C4(C)CC5)C(O)C(O)C3O)OC2CO)C(O)C(O)C1O
+green vegetables,Asiaticoside B,CC1OC(OC2C(O)C(O)C(OCC3OC(OC(=O)C45CCC(C)(C)CC4C4=CCC6C7(C)CC(O)C(O)C(C)(CO)C7C(O)CC6(C)C4(C)CC5)C(O)C(O)C3O)OC2CO)C(O)C(O)C1O
+many foods,Amylose,OCC1OC(O)C(O)C(O)C1O
+some of which are taro,Amylose,OCC1OC(O)C(O)C(O)C1O
+alcoholic beverages,Amylose,OCC1OC(O)C(O)C(O)C1O
+rice,Amylose,OCC1OC(O)C(O)C(O)C1O
+potato,Amylose,OCC1OC(O)C(O)C(O)C1O
+many foods,Sucrose,OCC1OC(CO)(OC2OC(CO)C(O)C(O)C2O)C(O)C1O
+some of which are rowanberry,Sucrose,OCC1OC(CO)(OC2OC(CO)C(O)C(O)C2O)C(O)C1O
+brassicas,Sucrose,OCC1OC(CO)(OC2OC(CO)C(O)C(O)C2O)C(O)C1O
+calabash,Sucrose,OCC1OC(CO)(OC2OC(CO)C(O)C(O)C2O)C(O)C1O
+hedge mustard,Sucrose,OCC1OC(CO)(OC2OC(CO)C(O)C(O)C2O)C(O)C1O
+straw,D-Xylose,OC[C@@H](O)[C@H](O)[C@@H](O)C=O
+corncobs,D-Xylose,OC[C@@H](O)[C@H](O)[C@@H](O)C=O
+pecan shells,D-Xylose,OC[C@@H](O)[C@H](O)[C@@H](O)C=O
+carrot,D-Xylose,OC[C@@H](O)[C@H](O)[C@@H](O)C=O
+dandelion,D-Xylose,OC[C@@H](O)[C@H](O)[C@@H](O)C=O
+german camomile,D-Xylose,OC[C@@H](O)[C@H](O)[C@@H](O)C=O
+sweet orange,D-Xylose,OC[C@@H](O)[C@H](O)[C@@H](O)C=O
+loquat,Cryptoxanthin diepoxide,C\C(\C=C\C=C(/C)\C=C\C12OC1(C)CCCC2(C)C)=C/C=C/C=C(\C)/C=C/C=C(\C)/C=C/C12OC1(C)CC(O)CC2(C)C
+fruits,Cryptoxanthin diepoxide,C\C(\C=C\C=C(/C)\C=C\C12OC1(C)CCCC2(C)C)=C/C=C/C=C(\C)/C=C/C=C(\C)/C=C/C12OC1(C)CC(O)CC2(C)C
+alcoholic beverages,Kojibiose,OCC(O)C(O)C(O)C(OC1OC(CO)C(O)C(O)C1O)C=O.OCC(O)C1OC(O)C(OC2OC(CO)C(O)C(O)C2O)C1O.OCC1OC(O)C(OC2OC(CO)C(O)C(O)C2O)C(O)C1O
+many foods,Lactose,OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)C(O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O
+some of which are tortilla,Lactose,OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)C(O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O
+swamp cabbage,Lactose,OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)C(O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O
+scrapple,Lactose,OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)C(O)O[C@@H]2CO)

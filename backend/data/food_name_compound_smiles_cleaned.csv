@@ -1,0 +1,461 @@
+food_name,compound_name,smiles
+Bourbon vanilla,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+abiyuch,Isoalliin,C\C=C/S(=O)CC(N)C(O)=O
+agar,Hydroquinone,OC1=CC=C(O)C=C1
+alaska blueberry,"3,4-Dihydroxyphenylacetic acid",OC(=O)CC1=CC(O)=C(O)C=C1
+alfalfa,L-Stachydrine,C[N+]1(C)CCC[C@H]1C([O-])=O
+alfalfa,trans-Cinnamyl alcohol,OC\C=C\C1=CC=CC=C1
+almond,Phytic acid,OP(O)(=O)O[C@H]1[C@H](OP(O)(O)=O)[C@@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@@H]1OP(O)(O)=O
+alpine sweetvetch,L-Tyrosine,NC(CC1=CC=C(O)C=C1)C(O)=O
+amaranth,Moupinamide,COC1=CC(\C=C\C(=O)NCCC2=CC=C(O)C=C2)=CC=C1O
+american cranberry,1H-Indole-3-acetamide,NC(=O)CC1=CNC2=CC=CC=C12
+anise,4-Methoxybenzaldehyde,COC1=CC=C(C=O)C=C1
+anise,Mequinol,COC1=CC=C(O)C=C1
+apple,Galangin,OC1=CC(O)=C2C(OC(=C(O)C2=O)C2=CC=CC=C2)=C1
+arabica coffee,4-Ethylphenol,CCC1=CC=C(O)C=C1
+arctic blackberry,Glycerol,OCC(O)CO
+arrowhead,L-Asparagine,N[C@@H](CC(N)=O)C(O)=O
+arrowroot,Phloretic acid,OC(=O)CCC1=CC=C(O)C=C1
+asparagus,2-Methoxy-4-vinylphenol,COC1=CC(C=C)=CC=C1O
+asparagus,Asparagusic acid,OC(=O)C1CSSC1
+asparagus,Asparagusic acid syn-S-oxide,OC(=O)[C@@H]1CSS(=O)C1
+avocado,Paucine,NCCCC\N=C(/O)\C=C/C1=CC(O)=C(O)C=C1
+avocado,Phloretic acid,OC(=O)CCC1=CC=C(O)C=C1
+barley,1H-Indole-3-acetamide,NC(=O)CC1=CNC2=CC=CC=C12
+barley,1H-Indole-3-methanamine,NCC1=CNC2=CC=CC=C12
+barley,Herniarin,COC1=CC2=C(C=CC(=O)O2)C=C1
+barley,N-Methyltyramine,CNCCC1=CC=C(O)C=C1
+beech nut,L-Asparagine,N[C@@H](CC(N)=O)C(O)=O
+beer,"3,5-Dihydroxybenzoic acid",OC(=O)C1=CC(O)=CC(O)=C1
+beer,"3,7-Dimethylquercetin",COC1=CC2=C(C(O)=C1)C(=O)C(OC)=C(O2)C1=CC(O)=C(O)C=C1
+beer,4-Ethylphenol,CCC1=CC=C(O)C=C1
+beer,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+biscuit,L-Hypoglycin A,NC(CC1CC1=C)C(O)=O
+bitter gourd,Ascorbigen,OC1COC2(O)C1OC(=O)C2(O)CC1=CNC2=CC=CC=C12
+bitter gourd,"alpha,alpha-Trehalose",OCC1OC(OC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O
+bitter gourd,alpha-Tocopherol,CC(C)CCC[C@@H](C)CCC[C@@H](C)CCC[C@]1(C)CCC2=C(O1)C(C)=C(C)C(O)=C2C
+black cabbage,L-Malic acid,O[C@@H](CC(O)=O)C(O)=O
+black elderberry,Ethyl salicylate,CCOC(=O)C1=C(O)C=CC=C1
+black elderberry,Hypoglycin B,NC(CCC(=O)NC(CC1CC1=C)C(O)=O)C(O)=O
+black elderberry,Sambubiose,OCC1OC(O)C(OC2OCC(O)C(O)C2O)C(O)C1O
+black huckleberry,L-Asparagine,N[C@@H](CC(N)=O)C(O)=O
+black mulberry,(S)-Naringenin,[H][C@]1(CC(=O)C2=C(O1)C=C(O)C=C2O)C1=CC=C(O)C=C1
+black walnut,Phytic acid,OP(O)(=O)O[C@H]1[C@H](OP(O)(O)=O)[C@@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@@H]1OP(O)(O)=O
+black-eyed pea,4-Hydroxybenzeneacetonitrile,OC1=CC=C(CC#N)C=C1
+blackberry,Diethyl malonate,CCOC(=O)CC(=O)OCC
+blackcurrant,Chlorogenoquinone,OC1CC(O)(CC(OC(=O)\C=C/C2=CC(=O)C(=O)C=C2)C1O)C(O)=O
+blue crab,L-Tyrosine,NC(CC1=CC=C(O)C=C1)C(O)=O
+broccoli,1H-Indole-3-methanol,OCC1=CNC2=CC=CC=C12
+brussel sprouts,1H-Indole-3-methanol,OCC1=CNC2=CC=CC=C12
+brussel sprouts,Indole-beta-carboxylic acid,OC(=O)C1=CNC2=CC=CC=C12
+butternut squash,2'-Hydroxydaidzein,OC1=CC(O)=C(C=C1)C1=COC2=C(C=CC(O)=C2)C1=O
+butternut squash,Anthranilic acid,NC1=CC=CC=C1C(O)=O
+cabbage,1H-Indole-3-methanol,OCC1=CNC2=CC=CC=C12
+cabbage,L-Canavanine,NC(CCON=C(N)N)C(O)=O
+calabash,Sucrose,OCC1OC(CO)(OC2OC(CO)C(O)C(O)C2O)C(O)C1O
+canada blueberry,trans-Cinnamyl alcohol,OC\C=C\C1=CC=CC=C1
+capers,L-Stachydrine,C[N+]1(C)CCC[C@H]1C([O-])=O
+capers,Umbelliferone,OC1=CC2=C(C=C1)C=CC(=O)O2
+caraway,(S)-[6]-Gingerol,CCCCCC(O)CC(=O)CCC1=CC=C(O)C(OC)=C1
+caraway,2-Methylbenzaldehyde,CC1=CC=CC=C1C=O
+caraway,4-Methylbenzaldehyde,CC1=CC=C(C=O)C=C1
+caraway,Erythritol,OCC(O)C(O)CO
+caraway,Herniarin,COC1=CC2=C(C=CC(=O)O2)C=C1
+carrot,"2,4,5-Trimethoxybenzaldehyde",COC1=CC(OC)=C(OC)C=C1C=O
+carrot,Chlorogenoquinone,OC1CC(O)(CC(OC(=O)\C=C/C2=CC(=O)C(=O)C=C2)C1O)C(O)=O
+carrot,D-Xylose,OC[C@@H](O)[C@H](O)[C@@H](O)C=O
+carrot,Isorhamnetin,COC1=C(O)C=CC(=C1)C1=C(O)C(=O)C2=C(O)C=C(O)C=C2O1
+carrot,Phytic acid,OP(O)(=O)O[C@H]1[C@H](OP(O)(O)=O)[C@@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@@H]1OP(O)(O)=O
+cashew nut,2-Hydroxy-6-pentadecylbenzoic acid,CCCCCCCCCCCCCCCC1=CC=CC(O)=C1C(O)=O
+cauliflower,"3,4-Dihydroxyphenylacetic acid",OC(=O)CC1=CC(O)=C(O)C=C1
+ceylon cinnamon,Cinnamyl acetate,CC(=O)OC\C=C/C1=CC=CC=C1
+cherimoya,Oxoglaucine,COC1=CC2=C(C=C1OC)C1=C(OC)C(OC)=CC3=C1C(=NC=C3)C2=O
+cherry tomato,Chalconaringenin,OC1=CC=C(\C=C\C(=O)C2=C(O)C=C(O)C=C2O)C=C1
+chickpea,Formononetin 7-(6''-malonylglucoside),COC1=CC=C(C=C1)C1=COC2=CC(OC3OC(COC(=O)CC(O)=O)C(O)C(O)C3O)=CC=C2C1=O
+chinese chives,L-Hypoglycin A,NC(CC1CC1=C)C(O)=O
+chinese cinnamon,Cinnamyl acetate,CC(=O)OC\C=C/C1=CC=CC=C1
+chinese mustard,trans-Cinnamyl alcohol,OC\C=C\C1=CC=CC=C1
+cloves,Benzyl salicylate,OC1=C(C=CC=C1)C(=O)OCC1=CC=CC=C1
+cloves,Eugenitin,COC1=CC2=C(C(=O)C=C(C)O2)C(O)=C1C
+cloves,Isoeugenitin,COC1=C(C)C2=C(C(O)=C1)C(=O)C=C(C)O2
+cocoa,5-Ethyl-2-methylpyridine,CCC1=CN=C(C)C=C1
+cocoa powder,Caffeoyl aspartic acid,OC(=O)CC(NC(=O)\C=C\C1=CC(O)=C(O)C=C1)C(O)=O
+coconut,Undecanoic acid,CCCCCCCCCCC(O)=O
+coffee,2-Ethyl-4-methylthiazole,CCC1=NC(C)=CS1
+coffee,2-Methoxy-4-vinylphenol,COC1=CC(C=C)=CC=C1O
+coffee,3-Ethylpyridine,CCC1=CC=CN=C1
+coffee,4-Ethyl-2-methylthiazole,CCC1=CSC(C)=N1
+coffee,L-Tartaric acid,O[C@H]([C@@H](O)C(O)=O)C(O)=O
+coffee,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+coffee,O-Methylcorypalline,COC1=CC2=C(CN(C)CC2)C=C1OC
+cold cut,Nicotinic acid,OC(=O)C1=CN=CC=C1
+common bean,Estradiol,[H][C@@]12CC[C@H](O)[C@@]1(C)CC[C@]1([H])C3=C(CC[C@@]21[H])C=C(O)C=C3
+common bean,Indole-3-methyl acetate,COC(=O)CC1=CNC2=C1C=CC=C2
+common bean,Procyanidin B1,O[C@H]1CC2=C(O)C=C(O)C([C@@H]3[C@@H](O)[C@H](OC4=CC(O)=CC(O)=C34)C3=CC=C(O)C(O)=C3)=C2O[C@@H]1C1=CC=C(O)C(O)=C1
+common beet,(S)-2-Azetidinecarboxylic acid,OC(=O)C1CCN1
+common beet,Betalamic acid,OC(=O)C1C\C(=C\C=O)C=C(N1)C(O)=O
+common beet,Prebetanin,OC1C(O)C(COS(O)(=O)=O)OC(OC2=C(O)C=C3C(CC(C([O-])=O)\[N+]3=C/C=C3\CC(NC(=C3)C(O)=O)C(O)=O)=C2)C1O
+common beet,Vulgaxanthin I,NC(=O)CCC(\N=C\C=C1\CC(NC(=C1)C(O)=O)C(O)=O)C(O)=O
+common beet,Vulgaxanthin II,OC(=O)CCC(\N=C\C=C1\CC(NC(=C1)C(O)=O)C(O)=O)C(O)=O
+common cabbage,Isoalliin,C\C=C/S(=O)CC(N)C(O)=O
+common cabbage,Vanillin,COC1=CC(C=O)=CC=C1O
+common grape,Gentisic acid,OC(=O)C1=C(O)C=CC(O)=C1
+common grape,L-Tartaric acid,O[C@H]([C@@H](O)C(O)=O)C(O)=O
+common grape,Neryl arabinofuranosyl-glucoside,CC(C)=CCC\C(C)=C/COC1OC(COC2OC(CO)C(O)C2O)C(O)C(O)C1O
+common grape,Neryl glucoside,CC(C)=CCC\C(C)=C/COC1OC(CO)C(O)C(O)C1O
+common grape,Pinotin A,[H][C@]1(CO)O[C@@]([H])(OC2=C3C=C(OC4=CC(O)=CC([O+]=C2C2=CC(OC)=C(O)C(OC)=C2)=C34)C2=CC=C(O)C(O)=C2)[C@]([H])(O)[C@@]([H])(O)[C@]1([H])O
+common hazelnut,Procyanidin B1,O[C@H]1CC2=C(O)C=C(O)C([C@@H]3[C@@H](O)[C@H](OC4=CC(O)=CC(O)=C34)C3=CC=C(O)C(O)=C3)=C2O[C@@H]1C1=CC=C(O)C(O)=C1
+common mushroom,Cinnamyl alcohol,OCC=CC1=CC=CC=C1
+common pea,"(S)-a-Amino-2,5-dihydro-5-oxo-4-isoxazolepropanoic acid N2-glucoside",NC(CC1=CN(OC1=O)C1OC(CO)C(O)C(O)C1O)C(O)=O
+common pea,1H-Indole-3-propanoic acid,OC(=O)CCC1=CNC2=CC=CC=C12
+common pea,L-3-Aminodihydro-2(3H)-furanone,NC1CCOC1=O
+common pea,L-DOPA 3'-glucoside,NC(CC1=CC(OC2OC(CO)C(O)C(O)C2O)=C(O)C=C1)C(O)=O
+common pea,L-carnitine,C[N+](C)(C)CC(O)CC([O-])=O
+common pea,N-Phenylacetylaspartic acid,OC(=O)CC(NC(=O)CC1=CC=CC=C1)C(O)=O
+common pea,N5-Hexanoylspermidine,CCCCCC(=O)N(CCCN)CCCCN
+common pea,Syringic acid,COC1=CC(=CC(OC)=C1O)C(O)=O
+common pea,Xenognosin A,COC1=C(C\C=C\C2=CC=C(O)C=C2)C=CC(O)=C1
+common sage,Gentisic acid,OC(=O)C1=C(O)C=CC(O)=C1
+common thyme,Diosmetin,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(O)C=C2O
+common walnut,Kaempferol 3-arabinoside,OCC1OC(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)C(O)C1O
+common wheat,"(R)-2,4-Dihydroxy-7-methoxy-2H-1,4-benzoxazin-3(4H)-one 2-glucoside",COC1=CC2=C(C=C1)N(O)C(=O)C(OC1OC(CO)C(O)C(O)C1O)O2
+common wheat,"2,6-Dimethoxy-1,4-benzoquinone",COC1=CC(=O)C=C(OC)C1=O
+common wheat,L-Homoserine,NC(CCO)C(O)=O
+concord grape,Diethyl malonate,CCOC(=O)CC(=O)OCC
+coriander,Ethyl undecanoate,CCCCCCCCCCC(=O)OCC
+corn,"(R)-2,4-Dihydroxy-7-methoxy-2H-1,4-benzoxazin-3(4H)-one 2-glucoside",COC1=CC2=C(C=C1)N(O)C(=O)C(OC1OC(CO)C(O)C(O)C1O)O2
+corn,4-Ethylphenol,CCC1=CC=C(O)C=C1
+corn,Blepharin,OCC1OC(OC2OC3=CC=CC=C3NC2=O)C(O)C(O)C1O
+corncobs,D-Xylose,OC[C@@H](O)[C@H](O)[C@@H](O)C=O
+cornmint,L-Homoserine,NC(CCO)C(O)=O
+cowpea,Dolichin A,CC(=C)C(O)CC1=C(O)C=CC2=C1OC1C2COC2=C1C=CC(O)=C2
+croton oil,Tiglic acid,C\C=C(\C)C(O)=O
+cucumber,4-Hydroxybenzeneacetonitrile,OC1=CC=C(CC#N)C=C1
+cucumber,Indole-beta-carboxylic acid,OC(=O)C1=CNC2=CC=CC=C12
+cumin,(S)-[6]-Gingerol,CCCCCC(O)CC(=O)CCC1=CC=C(O)C(OC)=C1
+custard apple,alpha-Tocopherol,CC(C)CCC[C@@H](C)CCC[C@@H](C)CCC[C@]1(C)CCC2=C(O1)C(C)=C(C)C(O)=C2C
+dandelion,D-Xylose,OC[C@@H](O)[C@H](O)[C@@H](O)C=O
+dill,2-(4-Methylphenyl)-2-propanol,CC1=CC=C(C=C1)C(C)(C)O
+dill,Gentisic acid,OC(=O)C1=C(O)C=CC(O)=C1
+dill,Isodillapiole,COC1=C(OC)C(\C=C\C)=CC2=C1OCO2
+dill,Kaempferol 3-glucuronide,OC1C(O)C(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)OC(C1O)C(O)=O
+dill,Syringic acid,COC1=CC(=CC(OC)=C1O)C(O)=O
+dock,Vanillin,COC1=CC(C=O)=CC=C1O
+eggplant,Isoalliin,C\C=C/S(=O)CC(N)C(O)=O
+eggs,Palmidrol,CCCCCCCCCCCCCCCC(=O)NCCO
+elderberry,1H-Indole-3-acetamide,NC(=O)CC1=CNC2=CC=CC=C12
+elderberry,Vanillin,COC1=CC(C=O)=CC=C1O
+endive,"Quercetin 3-O-(6""-malonyl-glucoside) 7-O-glucoside",OCC1OC(OC2=CC3=C(C(O)=C2)C(=O)C(OC2OC(COC(=O)CC(O)=O)C(O)C(O)C2O)=C(O3)C2=CC(O)=C(O)C=C2)C(O)C(O)C1O
+european cranberry,(S)-Naringenin,[H][C@]1(CC(=O)C2=C(O1)C=C(O)C=C2O)C1=CC=C(O)C=C1
+european plum,"2',6'-Dihydroxy-4'-methoxyacetophenone",COC1=CC(O)=C(C(C)=O)C(O)=C1
+european plum,L-Malic acid,O[C@@H](CC(O)=O)C(O)=O
+fennel,Kaempferol 3-glucuronide,OC1C(O)C(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)OC(C1O)C(O)=O
+fenugreek,Trigoforin,CC1=CC2=C(C=C1)C(C)=C(C)C(=O)O2
+fig,L-Malic acid,O[C@@H](CC(O)=O)C(O)=O
+fig,Xanthotoxol,[H]OC1=C2OC(=O)C([H])=C([H])C2=C([H])C2=C1OC([H])=C2[H]
+fox grape,"3,4-Dihydroxyphenylacetic acid",OC(=O)CC1=CC(O)=C(O)C=C1
+fox grape,L-Hypoglycin A,NC(CC1CC1=C)C(O)=O
+garden angelica (Angelica archangelica),Angelic acid,C\C=C(\C)C(O)=O
+garden onion,(R)C(S)S-S-Propylcysteine sulfoxide,CCCS(=O)CC(N)C(O)=O
+garden onion,"2,4,6-Trihydroxybenzoic acid",OC(=O)C1=C(O)C=C(O)C=C1O
+garden onion,Cycloalliin,CC1CS(=O)CC(N1)C(O)=O
+garden onion,N-gamma-L-Glutamyl-L-isoleucine,CCC(C)C(NC(=O)CCC(N)C(O)=O)C(O)=O
+garden onion,N-gamma-L-Glutamyl-L-phenylalanine,NC(CC\C(O)=N\C(CC1=CC=CC=C1)C(O)=O)C(O)=O
+garden onion,N-gamma-L-Glutamyl-L-valine,CC(C)C(NC(=O)CCC(N)C(O)=O)C(O)=O
+garden onion,"Quercetin 3,4',7-triglucoside",OCC1OC(OC2=CC3=C(C(O)=C2)C(=O)C(OC2OC(CO)C(O)C(O)C2O)=C(O3)C2=CC(O)=C(OC3OC(CO)C(O)C(O)C3O)C=C2)C(O)C(O)C1O
+garden onion,gamma-L-Glutamyl-S-(2-carboxy-1-propyl)cysteinylglycine,CC(CSCC(NC(=O)CCC(N)C(O)=O)C(=O)NCC(O)=O)C(O)=O
+garden onion (variety),Galangin,OC1=CC(O)=C2C(OC(=C(O)C2=O)C2=CC=CC=C2)=C1
+garden onion (variety),Nicotinic acid,OC(=O)C1=CN=CC=C1
+garden tomato,"1,2-Epoxy-1,2,7,7',8,8',11',12'-octahydro-psi,psi-carotene",CC(C)CCC\C(C)=C\CC\C(C)=C\C=C/C(/C)=C\C=C\C=C(\C)CC\C=C(/C)CC\C=C(/C)CCC1OC1(C)C
+garden tomato,"1,2-Epoxy-1,2,7,7',8,8',11,12-octahydro-psi,psi-carotene",CC(C)=CCC\C(C)=C\CC\C(C)=C\CC\C(C)=C/C=C/C=C(/C)\C=C/C=C(\C)CC\C=C(/C)CCC1OC1(C)C
+garden tomato,4-Methylbenzaldehyde,CC1=CC=C(C=O)C=C1
+garden tomato,Diisodityrosine,NC(CC1=CC=C(OC2=CC(CC(N)C(O)=O)=CC(=C2O)C2=C(O)C(OC3=CC=C(CC(N)C(O)=O)C=C3)=CC(CC(N)C(O)=O)=C2)C=C1)C(O)=O
+garden tomato,Erythritol,OCC(O)C(O)CO
+garden tomato,Ethyl salicylate,CCOC(=O)C1=C(O)C=CC=C1
+garden tomato,Isofucosterol glucoside,C\C=C(/CCC(C)C1CCC2C3CC=C4CC(CCC4(C)C3CCC12C)OC1OC(CO)C(O)C(O)C1O)C(C)C
+garden tomato,Lycopersiconol,CC(=O)C1C(O)CC2C3CCC4CC(O)CCC4(C)C3CCC12C
+garden tomato,"alpha,alpha-Trehalose",OCC1OC(OC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O
+garden tomato,beta1-Tomatidine,CC1C2C(CC3C4CCC5CC(CCC5(C)C4CCC23C)OC2OC(CO)C(OC3OC(CO)C(O)C(O)C3OC3OC(CO)C(O)C(O)C3O)C(O)C2O)OC11CCC(C)CN1
+garlic,N-gamma-L-Glutamyl-L-phenylalanine,NC(CC\C(O)=N\C(CC1=CC=CC=C1)C(O)=O)C(O)=O
+garlic,Protoisoeruboside B,CC(CCC1(O)OC2CC3C4CC(O)C5CC(CCC5(C)C4CCC3(C)C2C1C)OC1OC(CO)C(OC2OC(CO)C(O)C(OC3OC(CO)C(O)C(O)C3O)C2OC2OC(CO)C(O)C(O)C2O)C(O)C1O)COC1OC(CO)C(O)C(O)C1O
+garlic,gamma-L-Glutamyl-S-(2-carboxy-1-propyl)cysteinylglycine,CC(CSCC(NC(=O)CCC(N)C(O)=O)C(=O)NCC(O)=O)C(O)=O
+german camomile,Cinnamyl alcohol,OCC=CC1=CC=CC=C1
+german camomile,D-Xylose,OC[C@@H](O)[C@H](O)[C@@H](O)C=O
+german camomile,Isorhamnetin 7-glucoside,COC1=CC(=CC=C1O)C1=C(O)C(=O)C2=C(O)C=C(OC3OC(CO)C(O)C(O)C3O)C=C2O1
+german camomile,Xanthoxylin,COC1=CC(O)=C(C(C)=O)C(OC)=C1
+ginger,(S)-[6]-Gingerol,CCCCCC(O)CC(=O)CCC1=CC=C(O)C(OC)=C1
+ginger,2'-Hydroxydaidzein,OC1=CC(O)=C(C=C1)C1=COC2=C(C=CC(O)=C2)C1=O
+ginger,Anthranilic acid,NC1=CC=CC=C1C(O)=O
+ginger,Methylgingerol,CCCCCC(O)CC(=O)CCC1=CC=C(OC)C(OC)=C1
+ginkgo nuts,Ginkgolide J,CC1C(=O)OC2CC34C5OC(=O)C3(OC3OC(=O)C(O)C43C(C5O)C(C)(C)C)C12O
+ginkgo nuts,Tricetin,OC1=CC2=C(C(O)=C1)C(=O)C=C(O2)C1=CC(O)=C(O)C(O)=C1
+gram bean,Indole-3-methyl acetate,COC(=O)CC1=CNC2=C1C=CC=C2
+grape brandy,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+grape wine,"3,7-Dimethylquercetin",COC1=CC2=C(C(O)=C1)C(=O)C(OC)=C(O2)C1=CC(O)=C(O)C=C1
+grape wine,Galangin,OC1=CC(O)=C2C(OC(=C(O)C2=O)C2=CC=CC=C2)=C1
+grape wine,Pinotin A,[H][C@]1(CO)O[C@@]([H])(OC2=C3C=C(OC4=CC(O)=CC([O+]=C2C2=CC(OC)=C(O)C(OC)=C2)=C34)C2=CC=C(O)C(O)=C2)[C@]([H])(O)[C@@]([H])(O)[C@]1([H])O
+grapefruit,Didymin,COC1=CC=C(C=C1)C1CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+grapefruit,Nobiletin,COC1=CC=C(C=C1OC)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(OC)=C2OC
+grass pea,L-2-Amino-3-(oxalylamino)propanoic acid,NC(CNC(=O)C(O)=O)C(O)=O
+green bean,Kaempferol 3-glucuronide,OC1C(O)C(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)OC(C1O)C(O)=O
+green bean,Saringosterol 3-glucoside,CC(C)C(O)(CCC(C)C1CCC2C3CC=C4CC(CCC4(C)C3CCC12C)OC1OC(CO)C(O)C(O)C1O)C=C
+green bell pepper,"5-Ethyl-2,3-dimethylpyrazine",CCC1=CN=C(C)C(C)=N1
+green bell pepper,Procyanidin B1,O[C@H]1CC2=C(O)C=C(O)C([C@@H]3[C@@H](O)[C@H](OC4=CC(O)=CC(O)=C34)C3=CC=C(O)C(O)=C3)=C2O[C@@H]1C1=CC=C(O)C(O)=C1
+green zucchini,Kaempferol,OC1=CC=C(C=C1)C1=C(O)C(=O)C2=C(O1)C=C(O)C=C2O
+green zucchini,"NG,NG-Dimethyl-L-arginine",N[C@@H](CCC\N=C(/N)N(C)C)C(O)=O
+greenthread tea,Chalconaringenin,OC1=CC=C(\C=C\C(=O)C2=C(O)C=C(O)C=C2O)C=C1
+guava,Ascorbigen,OC1COC2(O)C1OC(=O)C2(O)CC1=CNC2=CC=CC=C12
+guava,Diethyl malonate,CCOC(=O)CC(=O)OCC
+guava,Diisopropyl disulfide,CC(C)SSC(C)C
+guava,Ethyl hexadecanoate,CCCCCCCCCCCCCCCC(=O)OCC
+guava,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+guava,Procyanidin B1,O[C@H]1CC2=C(O)C=C(O)C([C@@H]3[C@@H](O)[C@H](OC4=CC(O)=CC(O)=C34)C3=CC=C(O)C(O)=C3)=C2O[C@@H]1C1=CC=C(O)C(O)=C1
+hard wheat,L-Canavanine,NC(CCON=C(N)N)C(O)=O
+hedge mustard,Sucrose,OCC1OC(CO)(OC2OC(CO)C(O)C(O)C2O)C(O)C1O
+highbush blueberry,Cyanidin 3-(6''-acetyl-galactoside),[H][C@]1(COC(C)=O)O[C@@]([H])(OC2=CC3=C(O)C=C(O)C=C3[O+]=C2C2=CC=C(O)C(O)=C2)[C@]([H])(O)[C@@]([H])(O)[C@@]1([H])O
+highbush blueberry,Phenol,OC1=CC=CC=C1
+horseradish tree,Nicotinic acid,OC(=O)C1=CN=CC=C1
+hot chocolate,Caffeoyl aspartic acid,OC(=O)CC(NC(=O)\C=C\C1=CC(O)=C(O)C=C1)C(O)=O
+hyssop,Anthranilic acid,NC1=CC=CC=C1C(O)=O
+italian sweet red pepper,Isorhamnetin,COC1=C(O)C=CC(=C1)C1=C(O)C(=O)C2=C(O)C=C(O)C=C2O1
+italian sweet red pepper,trans-Cinnamyl alcohol,OC\C=C\C1=CC=CC=C1
+jackfruit,Mulberrin,CC(C)=CCC1=C2OC(=C(CC=C(C)C)C(=O)C2=C(O)C=C1O)C1=C(O)C=C(O)C=C1
+japanese persimmon,L-Lysine,NCCCC[C@H](N)C(O)=O
+jerusalem artichoke,L-Alanine,C[C@H](N)C(O)=O
+jew's ear,Hypoglycin B,NC(CCC(=O)NC(CC1CC1=C)C(O)=O)C(O)=O
+jicama,Erosnin,O=C1OC2=CC3=C(C=CO3)C=C2C2=C1C1=CC3=C(OCO3)C=C1O2
+jostaberry,Hydroquinone,OC1=CC=C(O)C=C1
+jute,4-Hydroxybenzeneacetonitrile,OC1=CC=C(CC#N)C=C1
+jute,Kaempferol 3-arabinoside,OCC1OC(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)C(O)C1O
+kai-lan,Glycerol,OCC(O)CO
+kai-lan,Hydroquinone,OC1=CC=C(O)C=C1
+kohlrabi,Cyclohexane,C1CCCCC1
+kumquat,Cinnamyl alcohol,OCC=CC1=CC=CC=C1
+kumquat,alpha-Tocopherol,CC(C)CCC[C@@H](C)CCC[C@@H](C)CCC[C@]1(C)CCC2=C(O1)C(C)=C(C)C(O)=C2C
+lemon,Chalconaringenin,OC1=CC=C(\C=C\C(=O)C2=C(O)C=C(O)C=C2O)C=C1
+lemon,L-Stachydrine,C[N+]1(C)CCC[C@H]1C([O-])=O
+lemon,Limocitrin,COC1=CC(=CC=C1O)C1=C(O)C(=O)C2=C(O1)C(OC)=C(O)C=C2O
+lemon,Limocitrin 3-glucoside,COC1=C(O)C=CC(=C1)C1=C(OC2OC(CO)C(O)C(O)C2O)C(=O)C2=C(O1)C(OC)=C(O)C=C2O
+lemon,N-Methyltyramine,CNCCC1=CC=C(O)C=C1
+lemon,Nobiletin,COC1=CC=C(C=C1OC)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(OC)=C2OC
+lemon,"p-Mentha-1,3,5,8-tetraene",CC(=C)C1=CC=C(C)C=C1
+lemon balm,Isorhamnetin,COC1=C(O)C=CC(=C1)C1=C(O)C(=O)C2=C(O)C=C(O)C=C2O1
+lemon sole,L-Tyrosine,NC(CC1=CC=C(O)C=C1)C(O)=O
+lentils,3-(1H-Indol-3-yl)-2-propenoic acid,OC(=O)\C=C/C1=CNC2=C1C=CC=C2
+lettuce,Chalconaringenin,OC1=CC=C(\C=C\C(=O)C2=C(O)C=C(O)C=C2O)C=C1
+lettuce,"Quercetin 3-O-(6""-malonyl-glucoside) 7-O-glucoside",OCC1OC(OC2=CC3=C(C(O)=C2)C(=O)C(OC2OC(COC(=O)CC(O)=O)C(O)C(O)C2O)=C(O3)C2=CC(O)=C(O)C=C2)C(O)C(O)C1O
+lima bean,Isoferreirin,COC1=C(C=CC(O)=C1)C1COC2=CC(O)=CC(O)=C2C1=O
+lingonberry,L-Lysine,NCCCC[C@H](N)C(O)=O
+loquat,Cryptoxanthin diepoxide,C\C(\C=C\C=C(/C)\C=C\C12OC1(C)CCCC2(C)C)=C/C=C/C=C(\C)/C=C/C=C(\C)/C=C/C12OC1(C)CC(O)CC2(C)C
+loquat,D-Tartaric acid,O[C@@H]([C@H](O)C(O)=O)C(O)=O
+lowbush blueberry,Cyanidin 3-(6''-acetyl-galactoside),[H][C@]1(COC(C)=O)O[C@@]([H])(OC2=CC3=C(O)C=C(O)C=C3[O+]=C2C2=CC=C(O)C(O)=C2)[C@]([H])(O)[C@@]([H])(O)[C@@]1([H])O
+macadamia nut,Umbelliferone,OC1=CC2=C(C=C1)C=CC(=O)O2
+macadamia nut (m,L-Pipecolic acid,OC(=O)[C@@H]1CCCCN1
+malabar spinach,Betavulgaroside I,CC1(C)CCC2(CCC3(C)C(=CCC4C5(C)CCC(OC6OC(C7OC(O)(C(OCC(O)=O)OC7C6O)C(O)=O)C(O)=O)C(C)(C)C5CCC34C)C2C1)C(=O)OC1OC(CO)C(O)C(O)C1O
+mamey sapote,Isoalliin,C\C=C/S(=O)CC(N)C(O)=O
+mamey sapote,L-Canavanine,NC(CCON=C(N)N)C(O)=O
+mamey sapote,L-Hypoglycin A,NC(CC1CC1=C)C(O)=O
+mango,Mangiferic acid,CC\C=C\CCCC\C=C\CCCCCCCC(O)=O
+melon,Diethyl malonate,CCOC(=O)CC(=O)OCC
+mexican groundcherry,(S)-Naringenin,[H][C@]1(CC(=O)C2=C(O1)C=C(O)C=C2O)C1=CC=C(O)C=C1
+mexican groundcherry,Kaempferol,OC1=CC=C(C=C1)C1=C(O)C(=O)C2=C(O1)C=C(O)C=C2O
+mexican oregano,3-Methylgalangin,COC1=C(OC2=CC(O)=CC(O)=C2C1=O)C1=CC=CC=C1
+miso,6''-Malonylgenistin,OC1C(O)C(COC(=O)CC(O)=O)OC(OC2=CC3=C(C(O)=C2)C(=O)C(=CO3)C2=CC=C(O)C=C2)C1O
+miso,Glycitein,COC1=C(O)C=C2OC=C(C(=O)C2=C1)C1=CC=C(O)C=C1
+mixed nuts,L-Proline,OC(=O)[C@@H]1CCCN1
+mulberry,L-Malic acid,O[C@@H](CC(O)=O)C(O)=O
+mung bean,Ascorbigen,OC1COC2(O)C1OC(=O)C2(O)CC1=CNC2=CC=CC=C12
+mung bean,Kaempferol 7-rhamnofuranoside,CC(O)C1OC(OC2=CC(O)=C3C(OC(=C(O)C3=O)C3=CC=C(O)C=C3)=C2)C(O)C1O
+mung bean,Syringic acid,COC1=CC(=CC(OC)=C1O)C(O)=O
+mung bean,Urocanic acid,OC(=O)\C=C/C1=CN=CN1
+mushrooms,Amitenone,CC(C)=CCC\C(C)=C\CC\C(C)=C\CC\C(C)=C\CC1=C(O)C(=O)C(CC2=C(O)C(=O)C(C\C=C(/C)CC\C=C(/C)CC\C=C(/C)CCC=C(C)C)=C(O)C2=O)=C(O)C1=O
+mushrooms,Erinacine G,CC(C)C(=O)CCC1(C)CCC2(C)C3OC4OCC5(O)C(O)C(=CCC2C1=O)C3C4(O)C5O
+mushrooms,L-Histidine trimethylbetaine,C[N+](C)(C)C(CC1=CN=CN1)C([O-])=O
+mushrooms,"alpha,alpha-Trehalose",OCC1OC(OC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O
+muskmelon,Isoorientin 2''-glucoside,OCC1OC(OC2C(O)C(O)C(CO)OC2C2=C(O)C3=C(OC(=CC3=O)C3=CC=C(O)C(O)=C3)C=C2O)C(O)C(O)C1O
+nance,L-Homoserine,NC(CCO)C(O)=O
+napa cabbage,Nicotinic acid,OC(=O)C1=CN=CC=C1
+nopal,alpha-Tocopherol,CC(C)CCC[C@@H](C)CCC[C@@H](C)CCC[C@]1(C)CCC2=C(O1)C(C)=C(C)C(O)=C2C
+nutmeg,2-(4-Methylphenyl)-2-propanol,CC1=CC=C(C=C1)C(C)(C)O
+nutmeg,Gentisic acid,OC(=O)C1=C(O)C=CC(O)=C1
+nutmeg,Moupinamide,COC1=CC(\C=C\C(=O)NCCC2=CC=C(O)C=C2)=CC=C1O
+nuts,"3,5-Dihydroxybenzoic acid",OC(=O)C1=CC(O)=CC(O)=C1
+nuts,4-Methylbenzaldehyde,CC1=CC=C(C=O)C=C1
+nuts,Kaempferol 3-arabinoside,OCC1OC(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)C(O)C1O
+nuts,Palmidrol,CCCCCCCCCCCCCCCC(=O)NCCO
+nuts,Stigmastentriol,CCC(CC(O)C(C)C1CCC2C3C(O)C=C4CC(O)CCC4(C)C3CCC12C)C(C)C
+oat,Vanilloside,COC1=C(OC2OC(CO)C(O)C(O)C2O)C=CC(C=O)=C1
+olive,"3,4-DHPEA-EA",COC(=O)C1=CO[C@@H](O)\C(=C/C)[C@@H]1CC(=O)OCCC1=CC=C(O)C(O)=C1
+olive,Homoveratric acid,COC1=CC=C(CC(O)=O)C=C1OC
+olive,Phloretic acid,OC(=O)CCC1=CC=C(O)C=C1
+olive,p-HPEA-EDA,[H]\C(C)=C(/C=O)C(CC=O)CC(=O)OCCC1=CC=C(O)C=C1
+orange bell pepper,"3,6-Epoxy-5,5',6,6'-tetrahydro-b,b-carotene-3',5,5',6'-tetrol",C\C(\C=C\C=C(/C)\C=C\C12OC(CC1(C)C)CC2(C)O)=C/C=C/C=C(\C)/C=C/C=C(\C)/C=C/C1(O)C(C)(C)CC(O)CC1(C)O
+orange bell pepper,"5-Ethyl-2,3-dimethylpyrazine",CCC1=CN=C(C)C(C)=N1
+orange bell pepper,Moupinamide,COC1=CC(\C=C\C(=O)NCCC2=CC=C(O)C=C2)=CC=C1O
+orange bell pepper,Phenol,OC1=CC=CC=C1
+orange mint,Eriodictyol 7-glucoside,OCC1OC(OC2=CC3=C(C(=O)CC(O3)C3=CC=C(O)C(O)=C3)C(O)=C2)C(O)C(O)C1O
+papaya,Cinnamyl alcohol,OCC=CC1=CC=CC=C1
+papaya,L-Alanine,C[C@H](N)C(O)=O
+papaya,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+papaya (Carica papaya),Triacetin,CC(=O)OCC(COC(C)=O)OC(C)=O
+parsley,"p-Mentha-1,3,5,8-tetraene",CC(=C)C1=CC=C(C)C=C1
+peach,Cryptochrome,C\C(\C=C\C=C(\C)C1OC2(C)CCCC(C)(C)C2=C1)=C/C=C\C=C(/C)\C=C/C=C(/C)C1OC2(C)CC(O)CC(C)(C)C2=C1
+peanut,"3,5-Dihydroxybenzoic acid",OC(=O)C1=CC(O)=CC(O)=C1
+peanut,Phloretic acid,OC(=O)CCC1=CC=C(O)C=C1
+pear,Chlorogenoquinone,OC1CC(O)(CC(OC(=O)\C=C/C2=CC(=O)C(=O)C=C2)C1O)C(O)=O
+pear,Kaempferol 3-arabinoside,OCC1OC(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)C(O)C1O
+pecan shells,D-Xylose,OC[C@@H](O)[C@H](O)[C@@H](O)C=O
+pepper (c,L-Sorbose,OCC(O)C(O)C(O)C(=O)CO.OCC1OC(O)(CO)C(O)C1O.OCC1(O)OCC(O)C(O)C1O
+pepper (c,Liquiritigenin,OC1=CC=C(C=C1)C1CC(=O)C2=C(O1)C=C(O)C=C2
+pepper (c,Nonivamide,CCCCCCCCC(=O)NCC1=CC(OC)=C(O)C=C1
+pepper (spice),"(E,E)-Trichostachine",O=C(\C=C\C=C\C1=CC=C2OCOC2=C1)N1CCCC1
+pepper (spice),1-(1-Methoxy-1-methylethyl)-4-methylbenzene,COC(C)(C)C1=CC=C(C)C=C1
+pepper (spice),Isopiperine,O=C(\C=C\C=C\C1=CC2=C(OCO2)C=C1)N1CCCCC1
+peppermint,"1,4-Dimethoxybenzene",COC1=CC=C(OC)C=C1
+peppermint,5-Ethyl-2-methylpyridine,CCC1=CN=C(C)C=C1
+peppermint,Diosmetin 7-rutinoside,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+peppermint,Eriodictyol 7-glucoside,OCC1OC(OC2=CC3=C(C(=O)CC(O3)C3=CC=C(O)C(O)=C3)C(O)=C2)C(O)C(O)C1O
+peppermint,Kaempferol,OC1=CC=C(C=C1)C1=C(O)C(=O)C2=C(O1)C=C(O)C=C2O
+peppermint,Pebrellin,COC1=C(OC)C=C(C=C1)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(O)=C2O
+persian lime,L-Alanine,C[C@H](N)C(O)=O
+pineapple,4-Aminobenzoic acid,NC1=CC=C(C=C1)C(O)=O
+pineapple,Diethyl malonate,CCOC(=O)CC(=O)OCC
+pomegranate,Estradiol,[H][C@@]12CC[C@H](O)[C@@]1(C)CC[C@]1([H])C3=C(CC[C@@]21[H])C=C(O)C=C3
+pomegranate,Xanthoxylin,COC1=CC(O)=C(C(C)=O)C(OC)=C1
+pot marjoram,Pebrellin,COC1=C(OC)C=C(C=C1)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(O)=C2O
+potato,Amylose,OCC1OC(O)C(O)C(O)C1O
+potato,Lubiminol,CC1C(O)C(O)CC(CO)C11CCC(C1)C(C)=C
+potato,Solacauline,CC1C2CCC(C)CN2C2CC3C4CC=C5CC(CCC5(C)C4CCC3(C)C12)OC1OCC(OC2OCC(OC3OC(CO)C(O)C(O)C3O)C(O)C2O)C(O)C1O
+pulses; fermented soya hydrolysate (shoyu),Vanillin acetate,COC1=C(OC(C)=O)C=CC(C=O)=C1
+purple mangosteen,Garcinone B,CC(C)=CCC1=C(O)C=C2OC3=C(C(=O)C2=C1O)C1=C(OC(C)(C)C=C1)C(O)=C3
+purple mangosteen,Garcinone C,CC(C)=CCC1=C(O)C2=C(OC3=CC(O)=C(O)C(CCC(C)(C)O)=C3C2=O)C=C1O
+purple mangosteen,Mangostanol,COC1=C(O)C=C2OC3=C(C(O)=C4CC(O)C(C)(C)OC4=C3)C(=O)C2=C1CC=C(C)C
+purslane,L-Canavanine,NC(CCON=C(N)N)C(O)=O
+quince,Umbelliferone,OC1=CC2=C(C=C1)C=CC(=O)O2
+red beetroot,(S)-2-Azetidinecarboxylic acid,OC(=O)C1CCN1
+red beetroot,Betalamic acid,OC(=O)C1C\C(=C\C=O)C=C(N1)C(O)=O
+red beetroot,Neobetanin,OCC1OC(OC2=C(O)C=C3C(CC(C([O-])=O)\[N+]3=C/C=C3C=C(NC(=C3)C(O)=O)C(O)=O)=C2)C(O)C(O)C1O
+red beetroot,Prebetanin,OC1C(O)C(COS(O)(=O)=O)OC(OC2=C(O)C=C3C(CC(C([O-])=O)\[N+]3=C/C=C3\CC(NC(=C3)C(O)=O)C(O)=O)=C2)C1O
+red beetroot,Vulgaxanthin I,NC(=O)CCC(\N=C\C=C1\CC(NC(=C1)C(O)=O)C(O)=O)C(O)=O
+red beetroot,Vulgaxanthin II,OC(=O)CCC(\N=C\C=C1\CC(NC(=C1)C(O)=O)C(O)=O)C(O)=O
+red bell pepper,"3,6-Epoxy-5,5',6,6'-tetrahydro-b,b-carotene-3',5,5',6'-tetrol",C\C(\C=C\C=C(/C)\C=C\C12OC(CC1(C)C)CC2(C)O)=C/C=C/C=C(\C)/C=C/C=C(\C)/C=C/C1(O)C(C)(C)CC(O)CC1(C)O
+red bell pepper,Hydroquinone,OC1=CC=C(O)C=C1
+red raspberry,4-Ethylphenol,CCC1=CC=C(O)C=C1
+red raspberry,Sanguiin H6,OC1=CC(=CC(O)=C1O)C(=O)OC1OC2COC(=O)C3=C(C(O)=C(O)C(O)=C3)C3=C(C(OC4=CC(=CC(O)=C4O)C(=O)OC4OC5COC(=O)C6=C(C(O)=C(O)C(O)=C6)C6=C(C=C(O)C(O)=C6O)C(=O)OC5C5OC(=O)C6=CC(O)=C(O)C(O)=C6C6=C(O)C(O)=C(O)C=C6C(=O)OC45)=C(O)C(O)=C3O)C(=O)OC2C2OC(=O)C3=CC(O)=C(O)C(O)=C3C3=C(O)C(O)=C(O)C=C3C(=O)OC12
+rice,4-Aminobenzoic acid,NC1=CC=C(C=C1)C(O)=O
+rice,Amylose,OCC1OC(O)C(O)C(O)C1O
+rice,Isoorientin 2''-glucoside,OCC1OC(OC2C(O)C(O)C(CO)OC2C2=C(O)C3=C(OC(=CC3=O)C3=CC=C(O)C(O)=C3)C=C2O)C(O)C(O)C1O
+rice,Oryzarol,CCCCCCCCCCCCCCCC(=O)OC1=CC=C(CC=C)C=C1OC
+rice,Undecanoic acid,CCCCCCCCCCC(O)=O
+roasted filbert,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+roasted peanut,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+rocket salad (sspecies),L-Lysine,NCCCC[C@H](N)C(O)=O
+roman camomile,"p-Mentha-1,3,5,8-tetraene",CC(=C)C1=CC=C(C)C=C1
+roselle,Liquiritigenin,OC1=CC=C(C=C1)C1CC(=O)C2=C(O1)C=C(O)C=C2
+rosemary,Diosmetin,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(O)C=C2O
+rosemary,Diosmetin 7-rutinoside,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+rosemary,Syringic acid,COC1=CC(=CC(OC)=C1O)C(O)=O
+rowanberry,Glycerol,OCC(O)CO
+rowanberry,Sucrose,OCC1OC(CO)(OC2OC(CO)C(O)C(O)C2O)C(O)C1O
+rye,Hypoglycin B,NC(CCC(=O)NC(CC1CC1=C)C(O)=O)C(O)=O
+sacred lotus,L-Sorbose,OCC(O)C(O)C(O)C(=O)CO.OCC1OC(O)(CO)C(O)C1O.OCC1(O)OCC(O)C(O)C1O
+sacred lotus,O-Methylcorypalline,COC1=CC2=C(CN(C)CC2)C=C1OC
+safflower,Safflor Yellow A,OCC1OC2C(OC3=C2C(=O)C(C(=O)\C=C\C2=CC=C(O)C=C2)=C(O)C3(O)C2OC(CO)C(O)C(O)C2O)C(O)C1O
+sapodilla,Moupinamide,COC1=CC(\C=C\C(=O)NCCC2=CC=C(O)C=C2)=CC=C1O
+scarlet bean,Isoferreirin,COC1=C(C=CC(O)=C1)C1COC2=CC(O)=CC(O)=C2C1=O
+scrapple,Lactose,OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)C(O)O[C@@H]2CO)
+sea-buckthornberry,Isorhamnetin 7-glucoside,COC1=CC(=CC=C1O)C1=C(O)C(=O)C2=C(O)C=C(OC3OC(CO)C(O)C(O)C3O)C=C2O1
+shallot,(S)-Naringenin,[H][C@]1(CC(=O)C2=C(O1)C=C(O)C=C2O)C1=CC=C(O)C=C1
+silver linden,Umbelliferone,OC1=CC2=C(C=C1)C=CC(=O)O2
+snow crab,L-Alanine,C[C@H](N)C(O)=O
+soft-necked garlic,2-Methylbenzaldehyde,CC1=CC=CC=C1C=O
+soft-necked garlic,Cycloalliin,CC1CS(=O)CC(N1)C(O)=O
+soft-necked garlic,N-gamma-L-Glutamyl-L-isoleucine,CCC(C)C(NC(=O)CCC(N)C(O)=O)C(O)=O
+soft-necked garlic,N-gamma-L-Glutamyl-L-phenylalanine,NC(CC\C(O)=N\C(CC1=CC=CC=C1)C(O)=O)C(O)=O
+soft-necked garlic,N-gamma-L-Glutamyl-L-valine,CC(C)C(NC(=O)CCC(N)C(O)=O)C(O)=O
+soft-necked garlic,Protoisoeruboside B,CC(CCC1(O)OC2CC3C4CC(O)C5CC(CCC5(C)C4CCC3(C)C2C1C)OC1OC(CO)C(OC2OC(CO)C(O)C(OC3OC(CO)C(O)C(O)C3O)C2OC2OC(CO)C(O)C(O)C2O)C(O)C1O)COC1OC(CO)C(O)C(O)C1O
+sorrel,Liquiritigenin,OC1=CC=C(C=C1)C1CC(=O)C2=C(O1)C=C(O)C=C2
+sourdough,L-Asparagine,N[C@@H](CC(N)=O)C(O)=O
+soursop (Annona muricata),Methyl nicotinate,COC(=O)C1=CN=CC=C1
+soy bean,6''-Malonylgenistin,OC1C(O)C(COC(=O)CC(O)=O)OC(OC2=CC3=C(C(O)=C2)C(=O)C(=CO3)C2=CC=C(O)C=C2)C1O
+soy bean,Glycitein,COC1=C(O)C=C2OC=C(C(=O)C2=C1)C1=CC=C(O)C=C1
+soy bean,Phytic acid,OP(O)(=O)O[C@H]1[C@H](OP(O)(O)=O)[C@@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@H](OP(O)(O)=O)[C@@H]1OP(O)(O)=O
+soy milk,Glycitein,COC1=C(O)C=C2OC=C(C(=O)C2=C1)C1=CC=C(O)C=C1
+soy sauce,6''-Malonylgenistin,OC1C(O)C(COC(=O)CC(O)=O)OC(OC2=CC3=C(C(O)=C2)C(=O)C(=CO3)C2=CC=C(O)C=C2)C1O
+soy sauce,Glycitein,COC1=C(O)C=C2OC=C(C(=O)C2=C1)C1=CC=C(O)C=C1
+spearmint,Chloroform,ClC(Cl)Cl
+spearmint,Diosmetin,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(O)C=C2O
+spearmint,Diosmetin 7-rutinoside,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+spearmint,Pebrellin,COC1=C(OC)C=C(C=C1)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(O)=C2O
+spearmint,"p-Mentha-1,3,5,8-tetraene",CC(=C)C1=CC=C(C)C=C1
+spinach,Amaranthin,OCC1OC(OC2=C(O)C=C3C(CC(C([O-])=O)\[N+]3=C/C=C3\CC(NC(=C3)C(O)=O)C(O)=O)=C2)C(OC2OC(C(O)C(O)C2O)C(O)=O)C(O)C1O
+spinach,Isorhamnetin 3-sophoroside 7-glucoside,COC1=CC(=CC=C1O)C1=C(OC2OC(CO)C(O)C(O)C2OC2OC(CO)C(O)C(O)C2O)C(=O)C2=C(O)C=C(OC3OC(CO)C(O)C(O)C3O)C=C2O1
+spinach,"NG,NG-Dimethyl-L-arginine",N[C@@H](CCC\N=C(/N)N(C)C)C(O)=O
+star anise,(S)-[6]-Gingerol,CCCCCC(O)CC(=O)CCC1=CC=C(O)C(OC)=C1
+star fruit,Cryptochrome,C\C(\C=C\C=C(\C)C1OC2(C)CCCC(C)(C)C2=C1)=C/C=C\C=C(/C)\C=C/C=C(/C)C1OC2(C)CC(O)CC(C)(C)C2=C1
+star fruit,L-Homoserine,NC(CCO)C(O)=O
+straw,D-Xylose,OC[C@@H](O)[C@H](O)[C@@H](O)C=O
+strawberry,4-Hydroxybenzeneacetonitrile,OC1=CC=C(CC#N)C=C1
+strawberry,Cyanidin 3-(6''-succinyl-glucoside),[H][C@]1(COC(=O)CCC(O)=O)O[C@@]([H])(OC2=CC3=C(O)C=C(O)C=C3[O+]=C2C2=CC=C(O)C(O)=C2)[C@]([H])(O)[C@@]([H])(O)[C@]1([H])O
+strawberry,Kaempferol 3-glucuronide,OC1C(O)C(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC=C(O)C=C2)OC(C1O)C(O)=O
+strawberry,Methyl nicotinate,COC(=O)C1=CN=CC=C1
+summer grape,2'-Hydroxydaidzein,OC1=CC(O)=C(C=C1)C1=COC2=C(C=CC(O)=C2)C1=O
+summer savory,L-Sorbose,OCC(O)C(O)C(O)C(=O)CO.OCC1OC(O)(CO)C(O)C1O.OCC1(O)OCC(O)C(O)C1O
+sunflower,Anthranilic acid,NC1=CC=CC=C1C(O)=O
+swamp cabbage,Lactose,OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)C(O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O
+swede,Isorhamnetin 3-sophoroside 7-glucoside,COC1=CC(=CC=C1O)C1=C(OC2OC(CO)C(O)C(O)C2OC2OC(CO)C(O)C(O)C2O)C(=O)C2=C(O)C=C(OC3OC(CO)C(O)C(O)C3O)C=C2O1
+sweet bay,Cinnamyl acetate,CC(=O)OC\C=C/C1=CC=CC=C1
+sweet bay,Nobiletin,COC1=CC=C(C=C1OC)C1=CC(=O)C2=C(O1)C(OC)=C(OC)C(OC)=C2OC
+sweet marjoram,2-(4-Methylphenyl)-2-propanol,CC1=CC=C(C=C1)C(C)(C)O
+sweet marjoram,Mequinol,COC1=CC=C(O)C=C1
+sweet marjoram,Phenol,OC1=CC=CC=C1
+sweet orange,"2',6'-Dihydroxy-4'-methoxyacetophenone",COC1=CC(O)=C(C(C)=O)C(O)=C1
+sweet orange,2-Methoxy-4-vinylphenol,COC1=CC(C=C)=CC=C1O
+sweet orange,D-Xylose,OC[C@@H](O)[C@H](O)[C@@H](O)C=O
+sweet orange,Didymin,COC1=CC=C(C=C1)C1CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+sweet orange,Diosmetin 7-rutinoside,COC1=C(O)C=C(C=C1)C1=CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+sweet orange,Galangin,OC1=CC(O)=C2C(OC(=C(O)C2=O)C2=CC=CC=C2)=C1
+sweet orange,Indole-3-methyl acetate,COC(=O)CC1=CNC2=C1C=CC=C2
+sweet orange,N-Methyltyramine,CNCCC1=CC=C(O)C=C1
+sweet rowanberry,L-Tyrosine,NC(CC1=CC=C(O)C=C1)C(O)=O
+tamarind,Phenol,OC1=CC=CC=C1
+taro,Amylose,OCC1OC(O)C(O)C(O)C1O
+tea,4-Methylbenzaldehyde,CC1=CC=C(C=O)C=C1
+tea,5-Ethyl-2-methylpyridine,CCC1=CN=C(C)C=C1
+tea,Didymin,COC1=CC=C(C=C1)C1CC(=O)C2=C(O1)C=C(OC1OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C1O)C=C2O
+tea,Eriodictyol 7-glucoside,OCC1OC(OC2=CC3=C(C(=O)CC(O3)C3=CC=C(O)C(O)=C3)C(O)=C2)C(O)C(O)C1O
+tea,Formononetin 7-(6''-malonylglucoside),COC1=CC=C(C=C1)C1=COC2=CC(OC3OC(COC(=O)CC(O)=O)C(O)C(O)C3O)=CC=C2C1=O
+tea,Isotheaflavin,OC1CC2=C(O)C=C(O)C=C2OC1C1=CC(O)=C(O)C2=C1C=C(C=C(O)C2=O)C1OC2=CC(O)=CC(O)=C2CC1O
+tea,L-2-Amino-3-(oxalylamino)propanoic acid,NC(CNC(=O)C(O)=O)C(O)=O
+tea,L-Malic acid caffeate,OC(=O)CC(OC(=O)\C=C\C1=CC=C(O)C(O)=C1)C(O)=O
+tea,Neryl glucoside,CC(C)=CCC\C(C)=C/COC1OC(CO)C(O)C(O)C1O
+tea,O-Methylcorypalline,COC1=CC2=C(CN(C)CC2)C=C1OC
+tea,Sanguiin H6,OC1=CC(=CC(O)=C1O)C(=O)OC1OC2COC(=O)C3=C(C(O)=C(O)C(O)=C3)C3=C(C(OC4=CC(=CC(O)=C4O)C(=O)OC4OC5COC(=O)C6=C(C(O)=C(O)C(O)=C6)C6=C(C=C(O)C(O)=C6O)C(=O)OC5C5OC(=O)C6=CC(O)=C(O)C(O)=C6C6=C(O)C(O)=C(O)C=C6C(=O)OC45)=C(O)C(O)=C3O)C(=O)OC2C2OC(=O)C3=CC(O)=C(O)C(O)=C3C3=C(O)C(O)=C(O)C=C3C(=O)OC12
+tea,Tricetin,OC1=CC2=C(C(O)=C1)C(=O)C=C(O2)C1=CC(O)=C(O)C(O)=C1
+tortilla,Lactose,OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)C(O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O
+turmeric,Glycerol,OCC(O)CO
+ucuhuba,"3,4-Dihydroxyphenylacetic acid",OC(=O)CC1=CC(O)=C(O)C=C1
+ucuhuba,Isoelemicin,COC1=CC(\C=C\C)=CC(OC)=C1OC
+watermelon,N-Acetyl-L-serine,CC(=O)NC(CO)C(O)=O
+wax gourd,Kaempferol,OC1=CC=C(C=C1)C1=C(O)C(=O)C2=C(O1)C=C(O)C=C2O
+welsh onion,L-Lysine,NCCCC[C@H](N)C(O)=O
+whisky,Ethyl undecanoate,CCCCCCCCCCC(=O)OCC
+white cabbage,"NG,NG-Dimethyl-L-arginine",N[C@@H](CCC\N=C(/N)N(C)C)C(O)=O
+white lupine,6''-Malonylgenistin,OC1C(O)C(COC(=O)CC(O)=O)OC(OC2=CC3=C(C(O)=C2)C(=O)C(=CO3)C2=CC=C(O)C=C2)C1O
+wild carrot,"2,4,5-Trimethoxybenzaldehyde",COC1=CC(OC)=C(OC)C=C1C=O
+wild carrot,2-Methoxy-4-vinylphenol,COC1=CC(C=C)=CC=C1O
+wild carrot,Chlorogenoquinone,OC1CC(O)(CC(OC(=O)\C=C/C2=CC(=O)C(=O)C=C2)C1O)C(O)=O
+wild celery,Herniarin,COC1=CC2=C(C=CC(=O)O2)C=C1
+wild leek,Cycloalliin,CC1CS(=O)CC(N1)C(O)=O
+wine,Ethyl undecanoate,CCCCCCCCCCC(=O)OCC
+winged bean,1-Methoxyphaseollidin,COC1=C2C3OC4=C(C=CC(O)=C4CC=C(C)C)C3COC2=CC(O)=C1
+yam,2'-Hydroxydaidzein,OC1=CC(O)=C(C=C1)C1=COC2=C(C=CC(O)=C2)C1=O
+yardlong bean,L-Proline,OC(=O)[C@@H]1CCCN1
+yellow bell pepper,"3,6-Epoxy-5,5',6,6'-tetrahydro-b,b-carotene-3',5,5',6'-tetrol",C\C(\C=C\C=C(/C)\C=C\C12OC(CC1(C)C)CC2(C)O)=C/C=C/C=C(\C)/C=C/C=C(\C)/C=C/C1(O)C(C)(C)CC(O)CC1(C)O
+yellow bell pepper,"5-Ethyl-2,3-dimethylpyrazine",CCC1=CN=C(C)C(C)=N1
+yellow bell pepper,Nonivamide,CCCCCCCCC(=O)NCC1=CC(OC)=C(O)C=C1
+yellow wax bean,Indole-3-methyl acetate,COC(=O)CC1=CNC2=C1C=CC=C2
+yellow wax bean,Isorhamnetin,COC1=C(O)C=CC(=C1)C1=C(O)C(=O)C2=C(O)C=C(O)C=C2O1
+yellow wax bean,L-Malic acid caffeate,OC(=O)CC(OC(=O)\C=C\C1=CC=C(O)C(O)=C1)C(O)=O
+yellow wax bean,"NG,NG-Dimethyl-L-arginine",N[C@@H](CCC\N=C(/N)N(C)C)C(O)=O
+yellow wax bean,Saringosterol 3-glucoside,CC(C)C(O)(CCC(C)C1CCC2C3CC=C4CC(CCC4(C)C3CCC12C)OC1OC(CO)C(O)C(O)C1O)C=C
