@@ -1515,42 +1515,69 @@ function App() {
                           </summary>
 
 
-                          <div className="shap-list">
-
-                            {item.shap.map(
-                              (
-                                shapItem,
-                                shapIndex
-                              ) => (
-
-                                <div
-                                  className="shap-row"
-                                  key={
-                                    shapIndex
-                                  }
-                                >
-
-                                  <span>
-
-                                    {shapItem.feature}
-
-                                  </span>
-
-
-                                  <strong>
-
-                                    {Number(
-                                      shapItem.shap_value
-                                    ).toFixed(4)}
-
-                                  </strong>
-
-                                </div>
-
-                              )
-                            )}
-
+                          <div className="shap-explanation-intro">
+                            <strong>Factors influencing the model prediction</strong>
+                            <p>
+                              Each value shows how a molecular fingerprint feature
+                              contributes to the model output. Positive values increase
+                              the output; negative values decrease it.
+                            </p>
                           </div>
+
+                          <div className="shap-chart">
+                            {item.shap.map((shapItem, shapIndex) => {
+                              const shapValue = Number(shapItem.shap_value) || 0;
+                              const maxShapValue = Math.max(
+                                ...item.shap.map((entry) =>
+                                  Math.abs(Number(entry.shap_value) || 0)
+                                ),
+                                0.000001
+                              );
+                              const featureMatch = String(shapItem.feature).match(
+                                /^(drug|food)_fp_(\d+)$/i
+                              );
+                              const featureLabel = featureMatch
+                                ? `${featureMatch[1].toLowerCase() === "drug" ? "Drug" : "Food"} molecular feature (${featureMatch[2]})`
+                                : shapItem.feature;
+
+                              return (
+                                <div className="shap-chart-row" key={shapIndex}>
+                                  <div className="shap-row-heading">
+                                    <span>{featureLabel}</span>
+                                    <strong>
+                                      {shapValue > 0 ? "+" : ""}
+                                      {shapValue.toFixed(4)}
+                                    </strong>
+                                  </div>
+
+                                  <div className="shap-bar-track">
+                                    <div className="shap-bar-center" />
+                                    <div
+                                      className={`shap-bar ${
+                                        shapValue >= 0 ? "positive" : "negative"
+                                      }`}
+                                      style={{
+                                        width: `${(Math.abs(shapValue) / maxShapValue) * 50}%`,
+                                        left: shapValue >= 0 ? "50%" : "auto",
+                                        right: shapValue < 0 ? "50%" : "auto",
+                                      }}
+                                    />
+                                  </div>
+                                </div>
+                              );
+                            })}
+                          </div>
+
+                          <div className="shap-legend">
+                            <span><i className="shap-legend-negative" /> Decreases model output</span>
+                            <span><i className="shap-legend-positive" /> Increases model output</span>
+                          </div>
+
+                          <p className="shap-note">
+                            Fingerprint indices identify encoded molecular features;
+                            they are not compound names. The chart shows model
+                            contributions, not clinical risk or interaction severity.
+                          </p>
 
                         </details>
 
