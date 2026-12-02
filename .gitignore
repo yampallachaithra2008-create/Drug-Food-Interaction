@@ -1,26 +1,10 @@
-
-# Python
-__pycache__/
-*.py[cod]
-venv/
 .venv/
-env/
-
-# React / Node
+venv/
+__pycache__/
+*.pyc
 node_modules/
 dist/
-
-# Environment variables
 .env
 .env.*
-
-# IDE
+.cache/
 .vscode/
-.idea/
-
-# Operating system
-.DS_Store
-Thumbs.db
-
-# Temporary files
-*.log
