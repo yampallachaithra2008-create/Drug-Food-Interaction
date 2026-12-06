@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+rdkit
+torch
+transformers
+Pillow
+pytesseract
+joblib
